@@ -220,13 +220,11 @@ class AstrologyResource extends BaseResource
     /**
      * Calculate synastry - Relationship compatibility analysis API
      *
-     * Calculate complete synastry (relationship compatibility) between two natal charts using
-     * Western tropical astrology. Analyzes inter-chart aspects between all planets to determine
-     * romantic, friendship, and karmic compatibility. Returns compatibility score (0-100),
-     * detailed inter-aspects with strength ratings, harmonious vs challenging aspect counts, and
-     * relationship dynamics analysis. Perfect for dating apps, matrimonial sites, relationship
-     * counseling tools, and astrology compatibility features. Based on professional astrological
-     * techniques.
+     * Read the relationship between two natal charts through Western tropical synastry. A
+     * pair-specific reading addresses person 1 as you and person 2 as they, bringing together
+     * attraction, friction and reciprocal house overlays. Every inter-chart aspect carries a short
+     * and detailed reading, themes and relationship guidance, alongside a compatibility score
+     * (0-100), aspect counts, strengths and challenges.
      *
      * POST /astrology/synastry
      *
