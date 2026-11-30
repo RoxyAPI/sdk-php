@@ -18,8 +18,9 @@ use Saloon\Http\Request;
  * Get current moon phase with illumination percentage, lunar age (days since new moon), zodiac
  * sign, and distance from Earth. Returns phase name (New Moon, Waxing Crescent Moon, First
  * Quarter Moon, Waxing Gibbous Moon, Full Moon, Waning Gibbous Moon, Last Quarter Moon, Waning
- * Crescent Moon) plus exact lunar position. Perfect for moon tracking apps, lunar calendars,
- * astrology widgets, and gardening by moon phase tools.
+ * Crescent Moon) plus exact lunar position, a reading of the phase in the Moon sign, and a
+ * daily interpretation with the next primary phase and its date. Perfect for moon tracking
+ * apps, lunar calendars, astrology widgets, and gardening by moon phase tools.
  *
  * GET /astrology/moon-phase/current
  */

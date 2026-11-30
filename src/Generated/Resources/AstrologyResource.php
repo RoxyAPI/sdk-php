@@ -1282,8 +1282,9 @@ class AstrologyResource extends BaseResource
      * Get current moon phase with illumination percentage, lunar age (days since new moon), zodiac
      * sign, and distance from Earth. Returns phase name (New Moon, Waxing Crescent Moon, First
      * Quarter Moon, Waxing Gibbous Moon, Full Moon, Waning Gibbous Moon, Last Quarter Moon, Waning
-     * Crescent Moon) plus exact lunar position. Perfect for moon tracking apps, lunar calendars,
-     * astrology widgets, and gardening by moon phase tools.
+     * Crescent Moon) plus exact lunar position, a reading of the phase in the Moon sign, and a
+     * daily interpretation with the next primary phase and its date. Perfect for moon tracking
+     * apps, lunar calendars, astrology widgets, and gardening by moon phase tools.
      *
      * GET /astrology/moon-phase/current
      *
@@ -1793,9 +1794,10 @@ class AstrologyResource extends BaseResource
     /**
      * Get upcoming moon phases - Next new moon, full moon, quarters
      *
-     * Get upcoming moon phase transitions (New Moon, First Quarter Moon, Full Moon, Third Quarter
-     * Moon) for the next weeks/months. Returns dates and phase names for each lunar quarter.
-     * Perfect for lunar event calendars, moon phase widgets, and astrology planning tools.
+     * Get upcoming moon phase transitions (New Moon, First Quarter Moon, Full Moon, Last Quarter
+     * Moon) for the next weeks/months. Returns dates and canonical English phase names for each
+     * lunar quarter. Perfect for lunar event calendars, moon phase widgets, and astrology planning
+     * tools.
      *
      * GET /astrology/moon-phase/upcoming
      *

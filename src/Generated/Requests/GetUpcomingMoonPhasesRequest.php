@@ -15,9 +15,10 @@ use Saloon\Http\Request;
 /**
  * Get upcoming moon phases - Next new moon, full moon, quarters
  *
- * Get upcoming moon phase transitions (New Moon, First Quarter Moon, Full Moon, Third Quarter
- * Moon) for the next weeks/months. Returns dates and phase names for each lunar quarter.
- * Perfect for lunar event calendars, moon phase widgets, and astrology planning tools.
+ * Get upcoming moon phase transitions (New Moon, First Quarter Moon, Full Moon, Last Quarter
+ * Moon) for the next weeks/months. Returns dates and canonical English phase names for each
+ * lunar quarter. Perfect for lunar event calendars, moon phase widgets, and astrology planning
+ * tools.
  *
  * GET /astrology/moon-phase/upcoming
  */
