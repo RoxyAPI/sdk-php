@@ -13,12 +13,12 @@ use Saloon\Enums\Method;
 use Saloon\Http\Request;
 
 /**
- * Get crystal by id - Crystal healing properties API
+ * Get crystal by id - Crystal meanings API
  *
- * Get complete healing properties and metaphysical data for a specific crystal or gemstone.
- * Returns spiritual, emotional, and physical healing interpretations along with chakra
- * associations, zodiac connections, elemental properties, and crystal pairing recommendations.
- * Authoritative interpretations covering all major healing crystals.
+ * Get complete meanings and metaphysical data for a specific crystal or gemstone. Returns
+ * spiritual, emotional, and physical interpretations along with chakra associations, zodiac
+ * connections, elemental properties, and crystal pairing recommendations. Authoritative
+ * interpretations covering all major healing crystals.
  *
  * GET /crystals/{id}
  */

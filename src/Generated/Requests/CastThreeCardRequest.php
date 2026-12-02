@@ -21,10 +21,10 @@ use Saloon\Traits\Body\HasJsonBody;
  * what led to this situation, Present the current energy and circumstances, and Future the
  * likely outcome if the current path continues. The most popular beginner-friendly spread,
  * perfect for quick insights, daily guidance, or exploring specific questions. Each position
- * includes a drawn card with reversal state, keywords, full meaning, and position-specific
- * interpretation. Returns a summary connecting all three cards. Ideal for tarot reading apps,
- * decision-making tools, and personal growth platforms. Optionally provide a seed for
- * reproducible readings.
+ * reads its drawn card in place, by its orientation, beside the full card meaning and
+ * keywords, and the summary reads the three cards together as one story. Ideal for tarot
+ * reading apps, decision-making tools, and personal growth platforms. Optionally provide a
+ * seed for reproducible readings.
  *
  * POST /tarot/spreads/three-card
  */

@@ -15,10 +15,10 @@ use Saloon\Http\Request;
 /**
  * Crystal pairings - Crystal combination API
  *
- * Get crystals that pair well with a given crystal for enhanced healing combinations. Returns
- * the source crystal along with its recommended companion stones and their properties.
- * Essential for crystal grid building, healing combination recommendations, and crystal shop
- * cross-sell features.
+ * Get crystals that pair well with a given crystal as complementary combinations. Returns the
+ * source crystal along with its recommended companion stones and their properties. Essential
+ * for crystal grid building, combination recommendations, and crystal shop cross-sell
+ * features.
  *
  * GET /crystals/pairings/{id}
  */

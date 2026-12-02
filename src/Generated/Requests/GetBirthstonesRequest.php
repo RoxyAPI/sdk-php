@@ -16,7 +16,7 @@ use Saloon\Http\Request;
  * Birthstones by month - Birthstone lookup API
  *
  * Get the traditional birthstone crystals for a given birth month. Returns summary data for
- * each crystal. Use the /crystals/{id} detail endpoint for full healing properties. Based on
+ * each crystal. Use the /crystals/{id} detail endpoint for full meanings. Based on
  * GIA-authoritative birthstone assignments. Perfect for birthday gift recommendations,
  * personalized crystal suggestions, and birthstone jewelry applications.
  *

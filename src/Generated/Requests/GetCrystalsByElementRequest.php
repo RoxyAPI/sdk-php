@@ -16,10 +16,9 @@ use Saloon\Http\Request;
  * Crystals by element - Elemental crystal lookup API
  *
  * Get healing crystals and gemstones associated with a specific natural element. Returns
- * summary data for each crystal. Use the /crystals/{id} detail endpoint for full healing
- * properties. Supports five elements: Earth, Water, Fire, Air, and Storm. Essential for
- * elemental crystal selection, nature-based healing, and element-themed crystal grid
- * applications.
+ * summary data for each crystal. Use the /crystals/{id} detail endpoint for full meanings.
+ * Supports five elements: Earth, Water, Fire, Air, and Storm. Essential for elemental crystal
+ * selection, nature-based healing, and element-themed crystal grid applications.
  *
  * GET /crystals/element/{element}
  */

@@ -24,14 +24,15 @@ use Saloon\Traits\Body\HasJsonBody;
  * professional assets, talents, and competitive advantages), Weaknesses (areas needing
  * development, skill gaps, or limiting beliefs), Opportunities (potential growth paths, new
  * ventures, or doors opening), Threats (obstacles, competition, or external challenges),
- * Advice (actionable guidance for navigating your career path), and Outcome (where your
- * professional journey is heading if you follow the guidance). Perfect for career coaching
- * platforms, professional development apps, business consulting tools, job search websites,
- * entrepreneurship platforms, and executive coaching services. Use for career transitions, job
- * offers evaluation, promotion decisions, starting a business, workplace conflicts, finding
- * your calling, or strategic career planning. Combines traditional tarot wisdom with modern
- * SWOT business analysis for practical professional insight. Ideal for employees,
- * entrepreneurs, freelancers, career changers, and anyone seeking vocational direction.
+ * Advice (actionable guidance for navigating your career path), and Outcome (one direction
+ * your work could take). Perfect for career coaching platforms, professional development apps,
+ * business consulting tools, job search websites, entrepreneurship platforms, and executive
+ * coaching services. Use for career transitions, job offers evaluation, promotion decisions,
+ * starting a business, workplace conflicts, finding your calling, or strategic career
+ * planning. Each position reads its drawn card through its SWOT role, upright or reversed, and
+ * the summary weighs strengths against weaknesses and the situation against the outcome. Ideal
+ * for employees, entrepreneurs, freelancers, career changers, and anyone seeking vocational
+ * direction.
  *
  * POST /tarot/spreads/career
  */

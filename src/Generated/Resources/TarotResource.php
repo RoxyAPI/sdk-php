@@ -29,14 +29,15 @@ class TarotResource extends BaseResource
      * professional assets, talents, and competitive advantages), Weaknesses (areas needing
      * development, skill gaps, or limiting beliefs), Opportunities (potential growth paths, new
      * ventures, or doors opening), Threats (obstacles, competition, or external challenges),
-     * Advice (actionable guidance for navigating your career path), and Outcome (where your
-     * professional journey is heading if you follow the guidance). Perfect for career coaching
-     * platforms, professional development apps, business consulting tools, job search websites,
-     * entrepreneurship platforms, and executive coaching services. Use for career transitions, job
-     * offers evaluation, promotion decisions, starting a business, workplace conflicts, finding
-     * your calling, or strategic career planning. Combines traditional tarot wisdom with modern
-     * SWOT business analysis for practical professional insight. Ideal for employees,
-     * entrepreneurs, freelancers, career changers, and anyone seeking vocational direction.
+     * Advice (actionable guidance for navigating your career path), and Outcome (one direction
+     * your work could take). Perfect for career coaching platforms, professional development apps,
+     * business consulting tools, job search websites, entrepreneurship platforms, and executive
+     * coaching services. Use for career transitions, job offers evaluation, promotion decisions,
+     * starting a business, workplace conflicts, finding your calling, or strategic career
+     * planning. Each position reads its drawn card through its SWOT role, upright or reversed, and
+     * the summary weighs strengths against weaknesses and the situation against the outcome. Ideal
+     * for employees, entrepreneurs, freelancers, career changers, and anyone seeking vocational
+     * direction.
      *
      * POST /tarot/spreads/career
      *
@@ -72,15 +73,14 @@ class TarotResource extends BaseResource
      * available, used by professional tarot readers worldwide for over a century. This 10-card
      * layout reveals the complete picture of any situation through distinct positions: Present
      * Situation (what is happening now), Challenge (obstacles crossing your path), Distant Past
-     * (root causes), Near Future (what is approaching in weeks ahead), Above (your conscious
-     * goal), Below (the underlying foundation), Advice (the approach to take), External Influences
-     * (environment and other people impact), Hopes and Fears (your desires and anxieties), and
-     * Final Outcome (where everything is headed). Perfect for life-changing decisions, complex
+     * (root causes), Near Future (what may be approaching), Above (your conscious goal), Below
+     * (the underlying foundation), Advice (the approach to take), External Influences (environment
+     * and other people impact), Hopes and Fears (your desires and anxieties), and Final Outcome
+     * (where the pattern could culminate). Perfect for life-changing decisions, complex
      * relationship questions, career transitions, spiritual guidance, and deep self-discovery.
      * Ideal for professional tarot apps, life coaching platforms, spiritual wellness websites, and
-     * divination tools requiring authoritative comprehensive readings. Each card position provides
-     * layered insight combining traditional tarot wisdom with modern psychological interpretation
-     * for actionable guidance.
+     * divination tools requiring authoritative comprehensive readings. Each position reads its
+     * drawn card in place, upright or reversed, and the summary reads the cross whole.
      *
      * POST /tarot/spreads/celtic-cross
      *
@@ -168,17 +168,17 @@ class TarotResource extends BaseResource
      * Perform a specialized 5-card relationship tarot spread analyzing romantic connections,
      * emotional dynamics, and partnership potential. This love-focused reading examines five
      * crucial relationship aspects: You (your current emotional state, needs, and what you bring
-     * to the relationship), Partner/Other (their emotional perspective, desires, and energy),
-     * Relationship Dynamic (the current energy and connection between you both), Challenge
-     * (obstacles needing attention, healing, or communication), and Outcome (where this romantic
-     * connection is naturally heading). Perfect for dating apps, relationship counseling
-     * platforms, matchmaking services, wellness apps, and romantic guidance tools. Provides deep
-     * insight into new relationships, existing partnerships, potential connections, breakup
-     * recovery, or self-love journeys. Ideal for understanding compatibility, resolving conflicts,
+     * to the relationship), Partner/Other (the other side of the connection, a perspective to
+     * weigh), Relationship Dynamic (the current energy and connection between you both), Challenge
+     * (the pattern that needs attention or communication), and Outcome (one direction the
+     * connection could take). Perfect for dating apps, relationship counseling platforms,
+     * matchmaking services, wellness apps, and romantic guidance tools. Provides deep insight into
+     * new relationships, existing partnerships, potential connections, breakup recovery, or
+     * self-love journeys. Ideal for understanding compatibility, resolving conflicts,
      * strengthening bonds, or deciding whether to pursue or continue a relationship. Each position
-     * reveals emotional truths combining traditional tarot relationship wisdom with modern
-     * relationship psychology. Use for individual readings or couples readings to gain perspective
-     * on romantic situations from singleness to marriage.
+     * reads its drawn card in place, upright or reversed, and the summary reads the five cards
+     * together. Use for individual readings or couples readings to gain perspective on romantic
+     * situations from singleness to marriage.
      *
      * POST /tarot/spreads/love
      *
@@ -214,10 +214,10 @@ class TarotResource extends BaseResource
      * what led to this situation, Present the current energy and circumstances, and Future the
      * likely outcome if the current path continues. The most popular beginner-friendly spread,
      * perfect for quick insights, daily guidance, or exploring specific questions. Each position
-     * includes a drawn card with reversal state, keywords, full meaning, and position-specific
-     * interpretation. Returns a summary connecting all three cards. Ideal for tarot reading apps,
-     * decision-making tools, and personal growth platforms. Optionally provide a seed for
-     * reproducible readings.
+     * reads its drawn card in place, by its orientation, beside the full card meaning and
+     * keywords, and the summary reads the three cards together as one story. Ideal for tarot
+     * reading apps, decision-making tools, and personal growth platforms. Optionally provide a
+     * seed for reproducible readings.
      *
      * POST /tarot/spreads/three-card
      *

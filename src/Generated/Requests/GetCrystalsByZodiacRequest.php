@@ -16,8 +16,8 @@ use Saloon\Http\Request;
  * Crystals by zodiac sign - Zodiac birthstone API
  *
  * Get healing crystals and gemstones associated with a specific zodiac sign. Returns summary
- * data for each crystal. Use the /crystals/{id} detail endpoint for full healing properties.
- * Supports all 12 zodiac signs from Aries through Pisces. Perfect for personalized crystal
+ * data for each crystal. Use the /crystals/{id} detail endpoint for full meanings. Supports
+ * all 12 zodiac signs from Aries through Pisces. Perfect for personalized crystal
  * recommendations based on astrological birth chart data.
  *
  * GET /crystals/zodiac/{sign}

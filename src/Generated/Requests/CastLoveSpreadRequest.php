@@ -20,17 +20,17 @@ use Saloon\Traits\Body\HasJsonBody;
  * Perform a specialized 5-card relationship tarot spread analyzing romantic connections,
  * emotional dynamics, and partnership potential. This love-focused reading examines five
  * crucial relationship aspects: You (your current emotional state, needs, and what you bring
- * to the relationship), Partner/Other (their emotional perspective, desires, and energy),
- * Relationship Dynamic (the current energy and connection between you both), Challenge
- * (obstacles needing attention, healing, or communication), and Outcome (where this romantic
- * connection is naturally heading). Perfect for dating apps, relationship counseling
- * platforms, matchmaking services, wellness apps, and romantic guidance tools. Provides deep
- * insight into new relationships, existing partnerships, potential connections, breakup
- * recovery, or self-love journeys. Ideal for understanding compatibility, resolving conflicts,
+ * to the relationship), Partner/Other (the other side of the connection, a perspective to
+ * weigh), Relationship Dynamic (the current energy and connection between you both), Challenge
+ * (the pattern that needs attention or communication), and Outcome (one direction the
+ * connection could take). Perfect for dating apps, relationship counseling platforms,
+ * matchmaking services, wellness apps, and romantic guidance tools. Provides deep insight into
+ * new relationships, existing partnerships, potential connections, breakup recovery, or
+ * self-love journeys. Ideal for understanding compatibility, resolving conflicts,
  * strengthening bonds, or deciding whether to pursue or continue a relationship. Each position
- * reveals emotional truths combining traditional tarot relationship wisdom with modern
- * relationship psychology. Use for individual readings or couples readings to gain perspective
- * on romantic situations from singleness to marriage.
+ * reads its drawn card in place, upright or reversed, and the summary reads the five cards
+ * together. Use for individual readings or couples readings to gain perspective on romantic
+ * situations from singleness to marriage.
  *
  * POST /tarot/spreads/love
  */

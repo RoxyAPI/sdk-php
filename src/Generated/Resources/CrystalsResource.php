@@ -23,7 +23,7 @@ class CrystalsResource extends BaseResource
      * Birthstones by month - Birthstone lookup API
      *
      * Get the traditional birthstone crystals for a given birth month. Returns summary data for
-     * each crystal. Use the /crystals/{id} detail endpoint for full healing properties. Based on
+     * each crystal. Use the /crystals/{id} detail endpoint for full meanings. Based on
      * GIA-authoritative birthstone assignments. Perfect for birthday gift recommendations,
      * personalized crystal suggestions, and birthstone jewelry applications.
      *
@@ -49,12 +49,12 @@ class CrystalsResource extends BaseResource
     }
 
     /**
-     * Get crystal by id - Crystal healing properties API
+     * Get crystal by id - Crystal meanings API
      *
-     * Get complete healing properties and metaphysical data for a specific crystal or gemstone.
-     * Returns spiritual, emotional, and physical healing interpretations along with chakra
-     * associations, zodiac connections, elemental properties, and crystal pairing recommendations.
-     * Authoritative interpretations covering all major healing crystals.
+     * Get complete meanings and metaphysical data for a specific crystal or gemstone. Returns
+     * spiritual, emotional, and physical interpretations along with chakra associations, zodiac
+     * connections, elemental properties, and crystal pairing recommendations. Authoritative
+     * interpretations covering all major healing crystals.
      *
      * GET /crystals/{id}
      *
@@ -81,10 +81,10 @@ class CrystalsResource extends BaseResource
     /**
      * Crystal pairings - Crystal combination API
      *
-     * Get crystals that pair well with a given crystal for enhanced healing combinations. Returns
-     * the source crystal along with its recommended companion stones and their properties.
-     * Essential for crystal grid building, healing combination recommendations, and crystal shop
-     * cross-sell features.
+     * Get crystals that pair well with a given crystal as complementary combinations. Returns the
+     * source crystal along with its recommended companion stones and their properties. Essential
+     * for crystal grid building, combination recommendations, and crystal shop cross-sell
+     * features.
      *
      * GET /crystals/pairings/{id}
      *
@@ -113,9 +113,9 @@ class CrystalsResource extends BaseResource
      *
      * Get healing crystals and gemstones that resonate with a specific chakra energy center.
      * Returns summary data for each crystal. Use the /crystals/{id} detail endpoint for full
-     * healing properties. Supports all 7 primary chakras: Root, Sacral, Solar Plexus, Heart,
-     * Throat, Third Eye, and Crown. Essential for crystal grid building, chakra balancing, and
-     * energy healing applications.
+     * meanings. Supports all 7 primary chakras: Root, Sacral, Solar Plexus, Heart, Throat, Third
+     * Eye, and Crown. Essential for crystal grid building, chakra balancing, and energy healing
+     * applications.
      *
      * GET /crystals/chakra/{chakra}
      *
@@ -149,10 +149,9 @@ class CrystalsResource extends BaseResource
      * Crystals by element - Elemental crystal lookup API
      *
      * Get healing crystals and gemstones associated with a specific natural element. Returns
-     * summary data for each crystal. Use the /crystals/{id} detail endpoint for full healing
-     * properties. Supports five elements: Earth, Water, Fire, Air, and Storm. Essential for
-     * elemental crystal selection, nature-based healing, and element-themed crystal grid
-     * applications.
+     * summary data for each crystal. Use the /crystals/{id} detail endpoint for full meanings.
+     * Supports five elements: Earth, Water, Fire, Air, and Storm. Essential for elemental crystal
+     * selection, nature-based healing, and element-themed crystal grid applications.
      *
      * GET /crystals/element/{element}
      *
@@ -186,8 +185,8 @@ class CrystalsResource extends BaseResource
      * Crystals by zodiac sign - Zodiac birthstone API
      *
      * Get healing crystals and gemstones associated with a specific zodiac sign. Returns summary
-     * data for each crystal. Use the /crystals/{id} detail endpoint for full healing properties.
-     * Supports all 12 zodiac signs from Aries through Pisces. Perfect for personalized crystal
+     * data for each crystal. Use the /crystals/{id} detail endpoint for full meanings. Supports
+     * all 12 zodiac signs from Aries through Pisces. Perfect for personalized crystal
      * recommendations based on astrological birth chart data.
      *
      * GET /crystals/zodiac/{sign}
@@ -225,8 +224,8 @@ class CrystalsResource extends BaseResource
      * Get the crystal of the day as a discovery teaser. Returns a deterministic crystal based on
      * the current date (or a provided seed date), ensuring all users see the same crystal for any
      * given day. Use the /crystals/{id} detail endpoint for complete spiritual, emotional, and
-     * physical healing properties. Perfect for daily guidance features, push notifications,
-     * wellness app widgets, and crystal journal integrations.
+     * physical meanings. Perfect for daily guidance features, push notifications, wellness app
+     * widgets, and crystal journal integrations.
      *
      * POST /crystals/daily
      *
@@ -261,10 +260,10 @@ class CrystalsResource extends BaseResource
      *
      * Get a randomly selected healing crystal as a discovery teaser. Returns a different crystal
      * on each request (non-deterministic). Use the /crystals/{id} detail endpoint for complete
-     * spiritual, emotional, and physical healing properties. Perfect for crystal discovery
-     * features, surprise crystal picks, crystal roulette games, and exploration widgets. For a
-     * deterministic daily crystal that is the same for all users on a given date, use the /daily
-     * endpoint instead.
+     * spiritual, emotional, and physical meanings. Perfect for crystal discovery features,
+     * surprise crystal picks, crystal roulette games, and exploration widgets. For a deterministic
+     * daily crystal that is the same for all users on a given date, use the /daily endpoint
+     * instead.
      *
      * GET /crystals/random
      *
@@ -343,8 +342,8 @@ class CrystalsResource extends BaseResource
      *
      * Retrieve healing crystals and gemstones with pagination. Supports optional filtering by
      * chakra, zodiac sign, element, color, or planet. Returns minimal summary fields per crystal.
-     * Use the detail endpoint for full healing properties. Perfect for building crystal explorer
-     * apps, healing stone guides, and personalized crystal recommendation engines.
+     * Use the detail endpoint for full meanings. Perfect for building crystal explorer apps,
+     * healing stone guides, and personalized crystal recommendation engines.
      *
      * GET /crystals
      *
@@ -355,8 +354,7 @@ class CrystalsResource extends BaseResource
      *   Filter by crystal color (partial match, case-insensitive). E.g., "pink", "green", "blue",
      *   "purple". Use GET /colors for valid values.
      * @param string|null $element
-     *   Filter by elemental association, case-insensitive. Valid values: Earth, Water, Fire, Air,
-     *   Storm.
+     *   Filter by elemental association, case-insensitive. Valid values: Earth, Water, Fire, Air.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -393,11 +391,11 @@ class CrystalsResource extends BaseResource
     /**
      * Search crystals - Crystal search API
      *
-     * Search for healing crystals by keyword or name. Matches against crystal names, healing
+     * Search for healing crystals by keyword or name. Matches against crystal names, theme
      * keywords, descriptions, and spiritual/emotional/physical meaning fields. Returns summary
-     * data for each crystal. Use the /crystals/{id} detail endpoint for full healing properties.
-     * Useful for building crystal search bars, keyword-based recommendation features, and healing
-     * property lookups.
+     * data for each crystal. Use the /crystals/{id} detail endpoint for full meanings. Useful for
+     * building crystal search bars, keyword-based recommendation features, and crystal meaning
+     * lookups.
      *
      * GET /crystals/search
      *

@@ -17,8 +17,8 @@ use Saloon\Http\Request;
  *
  * Retrieve healing crystals and gemstones with pagination. Supports optional filtering by
  * chakra, zodiac sign, element, color, or planet. Returns minimal summary fields per crystal.
- * Use the detail endpoint for full healing properties. Perfect for building crystal explorer
- * apps, healing stone guides, and personalized crystal recommendation engines.
+ * Use the detail endpoint for full meanings. Perfect for building crystal explorer apps,
+ * healing stone guides, and personalized crystal recommendation engines.
  *
  * GET /crystals
  */

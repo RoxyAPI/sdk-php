@@ -20,8 +20,8 @@ use Saloon\Traits\Body\HasJsonBody;
  * Get the crystal of the day as a discovery teaser. Returns a deterministic crystal based on
  * the current date (or a provided seed date), ensuring all users see the same crystal for any
  * given day. Use the /crystals/{id} detail endpoint for complete spiritual, emotional, and
- * physical healing properties. Perfect for daily guidance features, push notifications,
- * wellness app widgets, and crystal journal integrations.
+ * physical meanings. Perfect for daily guidance features, push notifications, wellness app
+ * widgets, and crystal journal integrations.
  *
  * POST /crystals/daily
  */

@@ -15,11 +15,11 @@ use Saloon\Http\Request;
 /**
  * Search crystals - Crystal search API
  *
- * Search for healing crystals by keyword or name. Matches against crystal names, healing
+ * Search for healing crystals by keyword or name. Matches against crystal names, theme
  * keywords, descriptions, and spiritual/emotional/physical meaning fields. Returns summary
- * data for each crystal. Use the /crystals/{id} detail endpoint for full healing properties.
- * Useful for building crystal search bars, keyword-based recommendation features, and healing
- * property lookups.
+ * data for each crystal. Use the /crystals/{id} detail endpoint for full meanings. Useful for
+ * building crystal search bars, keyword-based recommendation features, and crystal meaning
+ * lookups.
  *
  * GET /crystals/search
  */
