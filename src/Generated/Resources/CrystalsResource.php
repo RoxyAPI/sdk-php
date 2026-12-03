@@ -400,8 +400,9 @@ class CrystalsResource extends BaseResource
      * GET /crystals/search
      *
      * @param string $q
-     *   Search query (2-50 characters). Matches against crystal names, keywords, descriptions, and
-     *   meaning fields. Case-insensitive partial matching.
+     *   Search query (2-50 characters). Matches words and word beginnings in crystal names,
+     *   keywords, descriptions, and meaning fields, case and accent insensitive, with typos
+     *   forgiven. Name matches rank first.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested

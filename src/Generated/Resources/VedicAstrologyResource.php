@@ -2651,12 +2651,12 @@ class VedicAstrologyResource extends BaseResource
      * semi-sextile, undecile, semi-quintile, novile, semi-square, septile, quintile, binovile,
      * centile, biseptile, tredecile, sesqui-square, bi-quintile, quincunx, triseptile,
      * quadranovile). Returns exact date and time of closest approach using ternary search
-     * refinement. Uses degree-based aspect methodology on sidereal positions (Lahiri ayanamsa).
-     * Omit year and month to get the month in progress, so a published aspect calendar stays
-     * current without a redeploy. For Moon-specific aspects, use the /aspects/lunar endpoint.
-     * Essential for transit timing, muhurta selection, and monthly astrological forecasting.
-     * Monthly planetary aspects API, graha drishti calendar, mutual aspect ephemeris, minor
-     * aspects.
+     * refinement. Uses degree-based aspect methodology on sidereal positions (Lahiri ayanamsa) by
+     * default, tropical through coordinateSystem. Omit year and month to get the month in
+     * progress, so a published aspect calendar stays current without a redeploy. For Moon-specific
+     * aspects, use the /aspects/lunar endpoint. Essential for transit timing, muhurta selection,
+     * and monthly astrological forecasting. Monthly planetary aspects API, graha drishti calendar,
+     * mutual aspect ephemeris, minor aspects.
      *
      * POST /vedic-astrology/aspects/monthly
      *
@@ -2696,14 +2696,14 @@ class VedicAstrologyResource extends BaseResource
     /**
      * Monthly Ephemeris - Daily sidereal planetary positions for a month
      *
-     * Get daily sidereal ecliptic positions for all 9 Vedic planets (Navagraha) for an entire
-     * month. Returns longitude, zodiac sign, degree within sign, and retrograde status for each
-     * planet on each day. Calculated at noon UTC. Omit year and month to get the month in
-     * progress, so a published ephemeris page stays current without a redeploy. Essential for
-     * ephemeris generation, transit tracking, and planetary movement visualization. Monthly
-     * planetary ephemeris API, sidereal position table, daily graha gochara positions, ecliptic
-     * longitude calculator. Rahu and Ketu are the mean lunar node, referred to the true equinox of
-     * date, with Ketu exactly opposite Rahu.
+     * Get daily ecliptic positions for all 9 Vedic planets (Navagraha) for an entire month,
+     * sidereal (Lahiri) by default or tropical through coordinateSystem. Returns longitude, zodiac
+     * sign, degree within sign, and retrograde status for each planet on each day. Calculated at
+     * noon UTC. Omit year and month to get the month in progress, so a published ephemeris page
+     * stays current without a redeploy. Essential for ephemeris generation, transit tracking, and
+     * planetary movement visualization. Monthly planetary ephemeris API, sidereal position table,
+     * daily graha gochara positions, ecliptic longitude calculator. Rahu and Ketu are the mean
+     * lunar node, referred to the true equinox of date, with Ketu exactly opposite Rahu.
      *
      * POST /vedic-astrology/planetary-positions/monthly
      *

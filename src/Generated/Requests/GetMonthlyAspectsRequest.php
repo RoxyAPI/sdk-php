@@ -22,12 +22,12 @@ use Saloon\Traits\Body\HasJsonBody;
  * semi-sextile, undecile, semi-quintile, novile, semi-square, septile, quintile, binovile,
  * centile, biseptile, tredecile, sesqui-square, bi-quintile, quincunx, triseptile,
  * quadranovile). Returns exact date and time of closest approach using ternary search
- * refinement. Uses degree-based aspect methodology on sidereal positions (Lahiri ayanamsa).
- * Omit year and month to get the month in progress, so a published aspect calendar stays
- * current without a redeploy. For Moon-specific aspects, use the /aspects/lunar endpoint.
- * Essential for transit timing, muhurta selection, and monthly astrological forecasting.
- * Monthly planetary aspects API, graha drishti calendar, mutual aspect ephemeris, minor
- * aspects.
+ * refinement. Uses degree-based aspect methodology on sidereal positions (Lahiri ayanamsa) by
+ * default, tropical through coordinateSystem. Omit year and month to get the month in
+ * progress, so a published aspect calendar stays current without a redeploy. For Moon-specific
+ * aspects, use the /aspects/lunar endpoint. Essential for transit timing, muhurta selection,
+ * and monthly astrological forecasting. Monthly planetary aspects API, graha drishti calendar,
+ * mutual aspect ephemeris, minor aspects.
  *
  * POST /vedic-astrology/aspects/monthly
  */

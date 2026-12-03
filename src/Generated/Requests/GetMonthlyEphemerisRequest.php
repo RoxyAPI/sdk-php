@@ -17,14 +17,14 @@ use Saloon\Traits\Body\HasJsonBody;
 /**
  * Monthly Ephemeris - Daily sidereal planetary positions for a month
  *
- * Get daily sidereal ecliptic positions for all 9 Vedic planets (Navagraha) for an entire
- * month. Returns longitude, zodiac sign, degree within sign, and retrograde status for each
- * planet on each day. Calculated at noon UTC. Omit year and month to get the month in
- * progress, so a published ephemeris page stays current without a redeploy. Essential for
- * ephemeris generation, transit tracking, and planetary movement visualization. Monthly
- * planetary ephemeris API, sidereal position table, daily graha gochara positions, ecliptic
- * longitude calculator. Rahu and Ketu are the mean lunar node, referred to the true equinox of
- * date, with Ketu exactly opposite Rahu.
+ * Get daily ecliptic positions for all 9 Vedic planets (Navagraha) for an entire month,
+ * sidereal (Lahiri) by default or tropical through coordinateSystem. Returns longitude, zodiac
+ * sign, degree within sign, and retrograde status for each planet on each day. Calculated at
+ * noon UTC. Omit year and month to get the month in progress, so a published ephemeris page
+ * stays current without a redeploy. Essential for ephemeris generation, transit tracking, and
+ * planetary movement visualization. Monthly planetary ephemeris API, sidereal position table,
+ * daily graha gochara positions, ecliptic longitude calculator. Rahu and Ketu are the mean
+ * lunar node, referred to the true equinox of date, with Ketu exactly opposite Rahu.
  *
  * POST /vedic-astrology/planetary-positions/monthly
  */

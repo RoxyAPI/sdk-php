@@ -12,8 +12,8 @@ namespace RoxyAPI\Sdk\Generated\Resources;
 use RoxyAPI\Sdk\Generated\Resources\BaseResource;
 
 /**
- * Tarot reading API with the complete 78-card Rider-Waite-Smith deck and card meanings for
- * love, career, health, and sp...
+ * Tarot reading API with an original 78-card deck that takes your brand colours, and card
+ * meanings in the Rider-Waite-S...
  *
  * Accessed via $roxy->tarot.
  */
@@ -267,8 +267,10 @@ class TarotResource extends BaseResource
      *   Bad: "What should I do about my life?" The more specific the question, the more useful the
      *   tarot guidance.
      * @param string|null $seed
-     *   Optional seed for reproducible results. Same seed + same question = same answer. Useful for
-     *   testing, sharing readings, or ensuring consistency. Omit for random draws each time.
+     *   Optional seed for reproducible results. The same seed always draws the same card, whatever
+     *   the question, so build it from your user and the question (for example `user-42:` plus a
+     *   hash of the question) to give each question one answer. Useful for testing, sharing
+     *   readings, or ensuring consistency. Omit for random draws each time.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -348,8 +350,9 @@ class TarotResource extends BaseResource
      * Retrieve comprehensive details for a specific tarot card from the traditional
      * Rider-Waite-Smith deck including complete upright meanings (card drawn normally) and
      * reversed meanings (inverted/upside down interpretations for nuanced guidance). Each card
-     * provides keywords for quick reference, full editorial interpretations for both upright and
-     * reversed orientations, and guidance across life domains: love and relationships, career and
+     * provides an imageUrl from an original RoxyAPI deck, recoloured to your brand on request,
+     * keywords for quick reference, full editorial interpretations for both upright and reversed
+     * orientations, and guidance across life domains: love and relationships, career and
      * professional growth, finances and material success, health and wellbeing, spirituality and
      * personal development. Major Arcana cards (0-21) reveal deep spiritual lessons and
      * life-changing themes. Minor Arcana cards (Ace through King in Cups, Wands, Swords,
@@ -434,8 +437,9 @@ class TarotResource extends BaseResource
      * concerns), suit (cups for emotions and relationships, wands for creativity and passion,
      * swords for intellect and conflict, pentacles for material wealth and finances), or card
      * number (Ace=1 for new beginnings, 2-10 for progression, Page=11 for messages, Knight=12 for
-     * action, Queen=13 for mastery, King=14 for authority). Returns lightweight basic card data.
-     * Use GET /cards/{id} for full upright and reversed interpretations with keywords. Perfect for
+     * action, Queen=13 for mastery, King=14 for authority). Returns lightweight basic card data,
+     * each with an imageUrl from an original RoxyAPI deck that takes your brand colours. Use GET
+     * /cards/{id} for full upright and reversed interpretations with keywords. Perfect for
      * building tarot reference libraries, card databases, learning applications, or browsing the
      * complete traditional deck used by professional tarot readers worldwide.
      *
