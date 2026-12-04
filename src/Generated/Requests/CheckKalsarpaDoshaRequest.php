@@ -19,10 +19,10 @@ use Saloon\Traits\Body\HasJsonBody;
  *
  * Detect Kalsarpa dosha (Kalsarpa yoga) when all 7 planets are hemmed between Rahu-Ketu axis.
  * Accurate kalsarpa dosha calculator identifying 12 types (Ananta, Kulik, Vasuki, Shankhapala,
- * Padma, Mahapadma, Takshak, Karkotak, Shankhachud, Ghatak, Vishdhar, Sheshnag). Returns
- * severity and effects based on Rahu house position. Essential for Vedic astrology dosha
- * analysis, birth chart evaluation, and matrimonial compatibility. Considered significant
- * dosha affecting life obstacles and spiritual growth.
+ * Padma, Mahapadma, Takshak, Karkotak, Shankhachud, Ghatak, Vishdhar, Sheshnag). Returns the
+ * type named by the house of Rahu from the Lagna, with severity and traditional effects.
+ * Essential for Vedic astrology dosha analysis, birth chart evaluation, and matrimonial
+ * compatibility. Traditionally read as a significant dosha for obstacles and spiritual growth.
  *
  * POST /vedic-astrology/dosha/kalsarpa
  */

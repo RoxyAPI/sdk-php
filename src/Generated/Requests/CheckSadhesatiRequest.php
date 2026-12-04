@@ -19,10 +19,10 @@ use Saloon\Traits\Body\HasJsonBody;
  *
  * Calculate Sadhesati (Sade Sati) periods when Saturn transits 12th, 1st, and 2nd houses from
  * natal Moon. Accurate sade sati calculator with current status and phase identification
- * (Rising/Peak/Setting). Shani sadhesati 7.5 year period tracker. Returns Saturn transit dates
- * and effects on life. Essential for Saturn transit analysis, sadhesati remedies timing, and
- * understanding challenging Saturn periods in Vedic astrology. Important for timing major life
- * decisions.
+ * (Rising/Peak/Setting). Shani sadhesati 7.5 year period tracker. Returns whether Sade Sati is
+ * active today and the traditional reading of its phase. Essential for Saturn transit
+ * analysis, sadhesati remedies timing, and understanding challenging Saturn periods in Vedic
+ * astrology.
  *
  * POST /vedic-astrology/dosha/sadhesati
  */
