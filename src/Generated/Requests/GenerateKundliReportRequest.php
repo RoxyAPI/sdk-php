@@ -40,6 +40,7 @@ class GenerateKundliReportRequest extends Request implements HasBody
         public readonly ?string $format = null,
         public readonly ?array $page = null,
         public readonly ?bool $readings = null,
+        public readonly ?string $saveToken = null,
         public readonly mixed $timezone = null,
         public readonly ?string $lang = null,
     ) {
@@ -76,6 +77,9 @@ class GenerateKundliReportRequest extends Request implements HasBody
         }
         if ($this->readings !== null) {
             $body['readings'] = $this->readings;
+        }
+        if ($this->saveToken !== null) {
+            $body['saveToken'] = $this->saveToken;
         }
         $body['time'] = $this->time;
         if ($this->timezone !== null) {

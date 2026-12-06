@@ -41,6 +41,7 @@ class GenerateNatalReportRequest extends Request implements HasBody
         public readonly ?string $nodeType = null,
         public readonly ?array $page = null,
         public readonly ?bool $readings = null,
+        public readonly ?string $saveToken = null,
         public readonly ?string $lang = null,
     ) {
     }
@@ -76,6 +77,9 @@ class GenerateNatalReportRequest extends Request implements HasBody
         }
         if ($this->readings !== null) {
             $body['readings'] = $this->readings;
+        }
+        if ($this->saveToken !== null) {
+            $body['saveToken'] = $this->saveToken;
         }
         $body['time'] = $this->time;
         $body['timezone'] = $this->timezone;

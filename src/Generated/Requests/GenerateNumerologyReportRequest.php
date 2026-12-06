@@ -39,6 +39,7 @@ class GenerateNumerologyReportRequest extends Request implements HasBody
         public readonly ?string $format = null,
         public readonly ?array $page = null,
         public readonly ?bool $readings = null,
+        public readonly ?string $saveToken = null,
         public readonly ?string $targetDate = null,
         public readonly ?string $lang = null,
     ) {
@@ -72,6 +73,9 @@ class GenerateNumerologyReportRequest extends Request implements HasBody
         }
         if ($this->readings !== null) {
             $body['readings'] = $this->readings;
+        }
+        if ($this->saveToken !== null) {
+            $body['saveToken'] = $this->saveToken;
         }
         if ($this->targetDate !== null) {
             $body['targetDate'] = $this->targetDate;

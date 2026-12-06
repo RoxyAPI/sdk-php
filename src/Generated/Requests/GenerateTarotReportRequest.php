@@ -35,6 +35,7 @@ class GenerateTarotReportRequest extends Request implements HasBody
         public readonly ?array $page = null,
         public readonly ?string $question = null,
         public readonly ?bool $readings = null,
+        public readonly ?string $saveToken = null,
         public readonly ?string $seed = null,
         public readonly ?string $spread = null,
         public readonly ?string $lang = null,
@@ -66,6 +67,9 @@ class GenerateTarotReportRequest extends Request implements HasBody
         }
         if ($this->readings !== null) {
             $body['readings'] = $this->readings;
+        }
+        if ($this->saveToken !== null) {
+            $body['saveToken'] = $this->saveToken;
         }
         if ($this->seed !== null) {
             $body['seed'] = $this->seed;

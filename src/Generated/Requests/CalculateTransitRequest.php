@@ -23,10 +23,12 @@ use Saloon\Traits\Body\HasJsonBody;
  * classical Gochara uses, and natalHouse is counted from the Lagna. Also returns graha drishti
  * onto the natal grahas (7th for every graha, plus Mars 4th and 8th, Jupiter 5th and 9th,
  * Saturn 3rd and 10th), degree-based angular aspects with orbs, the Gochara Kaksha verdict,
- * and highlighted transits from the slow-moving grahas (Jupiter, Saturn, Rahu, Ketu).
- * Essential for timing predictions, event forecasting, and understanding current planetary
- * influences. Transit analysis API, gochar calculator, vedic transit predictions, Chandra
- * Lagna gochara, graha drishti.
+ * and highlighted transits from the slow-moving grahas (Jupiter, Saturn, Rahu, Ketu). The
+ * interpretation reads the whole gochara from the natal Moon, and each highlighted transit
+ * carries its own reading with the months its graha entered and leaves the sign, in the
+ * requested language. Essential for timing predictions, event forecasting, and understanding
+ * current planetary influences. Transit analysis API, gochar calculator, vedic transit
+ * predictions, Chandra Lagna gochara, graha drishti.
  *
  * POST /vedic-astrology/transit
  */
@@ -45,6 +47,7 @@ class CalculateTransitRequest extends Request implements HasBody
         public readonly ?string $coordinateSystem = null,
         public readonly mixed $timezone = null,
         public readonly ?string $transitTime = null,
+        public readonly ?string $lang = null,
     ) {
     }
 
@@ -75,5 +78,18 @@ class CalculateTransitRequest extends Request implements HasBody
         }
 
         return $body;
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    protected function defaultQuery(): array
+    {
+        $query = [];
+        if ($this->lang !== null) {
+            $query['lang'] = $this->lang;
+        }
+
+        return $query;
     }
 }

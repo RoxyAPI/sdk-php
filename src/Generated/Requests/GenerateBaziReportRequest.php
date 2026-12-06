@@ -43,6 +43,7 @@ class GenerateBaziReportRequest extends Request implements HasBody
         public readonly ?float $longitude = null,
         public readonly ?array $page = null,
         public readonly ?bool $readings = null,
+        public readonly ?string $saveToken = null,
         public readonly ?string $yearBoundary = null,
         public readonly ?string $lang = null,
     ) {
@@ -84,6 +85,9 @@ class GenerateBaziReportRequest extends Request implements HasBody
         }
         if ($this->readings !== null) {
             $body['readings'] = $this->readings;
+        }
+        if ($this->saveToken !== null) {
+            $body['saveToken'] = $this->saveToken;
         }
         $body['time'] = $this->time;
         $body['timezone'] = $this->timezone;

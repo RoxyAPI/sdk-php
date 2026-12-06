@@ -92,6 +92,10 @@ class ReportsResource extends BaseResource
      * @param bool|null $readings
      *   Whether the report carries its written readings. false keeps the charts, tables and key
      *   figures and leaves out every interpretation, for a chart-only report at the same cost.
+     * @param string|null $saveToken
+     *   The saveToken an earlier response returned. Send it with the same request in another format
+     *   within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not
+     *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $yearBoundary
      *   Which instant starts the sexagenary YEAR. "li-chun" is Beginning of Spring, around 4
      *   February, and is the classical rule every BaZi text uses, so it is the default on this
@@ -119,11 +123,12 @@ class ReportsResource extends BaseResource
         ?float $longitude = null,
         ?array $page = null,
         ?bool $readings = null,
+        ?string $saveToken = null,
         ?string $yearBoundary = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateBaziReportRequest(date: $date, gender: $gender, time: $time, timezone: $timezone, year: $year, branding: $branding, dayBoundary: $dayBoundary, format: $format, hourClock: $hourClock, latitude: $latitude, longitude: $longitude, page: $page, readings: $readings, yearBoundary: $yearBoundary, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateBaziReportRequest(date: $date, gender: $gender, time: $time, timezone: $timezone, year: $year, branding: $branding, dayBoundary: $dayBoundary, format: $format, hourClock: $hourClock, latitude: $latitude, longitude: $longitude, page: $page, readings: $readings, saveToken: $saveToken, yearBoundary: $yearBoundary, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -184,6 +189,10 @@ class ReportsResource extends BaseResource
      * @param bool|null $readings
      *   Whether the report carries its written readings. false keeps the charts, tables and key
      *   figures and leaves out every interpretation, for a chart-only report at the same cost.
+     * @param string|null $saveToken
+     *   The saveToken an earlier response returned. Send it with the same request in another format
+     *   within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not
+     *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
      *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
@@ -201,10 +210,11 @@ class ReportsResource extends BaseResource
         ?string $nodeType = null,
         ?array $page = null,
         ?bool $readings = null,
+        ?string $saveToken = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateHumanDesignReportRequest(date: $date, time: $time, timezone: $timezone, branding: $branding, format: $format, latitude: $latitude, longitude: $longitude, nodeType: $nodeType, page: $page, readings: $readings, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateHumanDesignReportRequest(date: $date, time: $time, timezone: $timezone, branding: $branding, format: $format, latitude: $latitude, longitude: $longitude, nodeType: $nodeType, page: $page, readings: $readings, saveToken: $saveToken, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -258,6 +268,10 @@ class ReportsResource extends BaseResource
      * @param bool|null $readings
      *   Whether the report carries its written readings. false keeps the charts, tables and key
      *   figures and leaves out every interpretation, for a chart-only report at the same cost.
+     * @param string|null $saveToken
+     *   The saveToken an earlier response returned. Send it with the same request in another format
+     *   within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not
+     *   billed. An expired token, or one for a different request, bills as usual.
      * @param mixed|null $timezone
      *   Timezone: an IANA name (e.g. "America/New_York", "Europe/London", or `cities[0].timezone`
      *   from /location/search) or decimal hours from UTC (e.g. -5 for EST, 5.5 for IST). An IANA
@@ -279,11 +293,12 @@ class ReportsResource extends BaseResource
         ?string $format = null,
         ?array $page = null,
         ?bool $readings = null,
+        ?string $saveToken = null,
         mixed $timezone = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateKundliReportRequest(date: $date, latitude: $latitude, longitude: $longitude, time: $time, ayanamsa: $ayanamsa, ayanamsaValue: $ayanamsaValue, branding: $branding, format: $format, page: $page, readings: $readings, timezone: $timezone, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateKundliReportRequest(date: $date, latitude: $latitude, longitude: $longitude, time: $time, ayanamsa: $ayanamsa, ayanamsaValue: $ayanamsaValue, branding: $branding, format: $format, page: $page, readings: $readings, saveToken: $saveToken, timezone: $timezone, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -328,6 +343,10 @@ class ReportsResource extends BaseResource
      * @param bool|null $readings
      *   Whether the report carries its written readings. false keeps the charts, tables and key
      *   figures and leaves out every interpretation, for a chart-only report at the same cost.
+     * @param string|null $saveToken
+     *   The saveToken an earlier response returned. Send it with the same request in another format
+     *   within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not
+     *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
      *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
@@ -343,10 +362,11 @@ class ReportsResource extends BaseResource
         ?string $format = null,
         ?array $page = null,
         ?bool $readings = null,
+        ?string $saveToken = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateMatchmakingReportRequest(person1: $person1, person2: $person2, ayanamsa: $ayanamsa, ayanamsaValue: $ayanamsaValue, branding: $branding, format: $format, page: $page, readings: $readings, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateMatchmakingReportRequest(person1: $person1, person2: $person2, ayanamsa: $ayanamsa, ayanamsaValue: $ayanamsaValue, branding: $branding, format: $format, page: $page, readings: $readings, saveToken: $saveToken, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -399,6 +419,10 @@ class ReportsResource extends BaseResource
      * @param bool|null $readings
      *   Whether the report carries its written readings. false keeps the charts, tables and key
      *   figures and leaves out every interpretation, for a chart-only report at the same cost.
+     * @param string|null $saveToken
+     *   The saveToken an earlier response returned. Send it with the same request in another format
+     *   within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not
+     *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
      *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
@@ -417,10 +441,11 @@ class ReportsResource extends BaseResource
         ?string $nodeType = null,
         ?array $page = null,
         ?bool $readings = null,
+        ?string $saveToken = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateNatalReportRequest(date: $date, latitude: $latitude, longitude: $longitude, time: $time, timezone: $timezone, branding: $branding, format: $format, houseSystem: $houseSystem, nodeType: $nodeType, page: $page, readings: $readings, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateNatalReportRequest(date: $date, latitude: $latitude, longitude: $longitude, time: $time, timezone: $timezone, branding: $branding, format: $format, houseSystem: $houseSystem, nodeType: $nodeType, page: $page, readings: $readings, saveToken: $saveToken, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -463,6 +488,10 @@ class ReportsResource extends BaseResource
      * @param bool|null $readings
      *   Whether the report carries its written readings. false keeps the charts, tables and key
      *   figures and leaves out every interpretation, for a chart-only report at the same cost.
+     * @param string|null $saveToken
+     *   The saveToken an earlier response returned. Send it with the same request in another format
+     *   within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not
+     *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $targetDate
      *   Date to read the chart on, in YYYY-MM-DD format, in the years 100 to 2100, on or after the
      *   birth date. Send the local date of the user for an exact answer: it sets
@@ -484,11 +513,12 @@ class ReportsResource extends BaseResource
         ?string $format = null,
         ?array $page = null,
         ?bool $readings = null,
+        ?string $saveToken = null,
         ?string $targetDate = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateNumerologyReportRequest(day: $day, fullName: $fullName, month: $month, year: $year, branding: $branding, currentYear: $currentYear, format: $format, page: $page, readings: $readings, targetDate: $targetDate, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateNumerologyReportRequest(day: $day, fullName: $fullName, month: $month, year: $year, branding: $branding, currentYear: $currentYear, format: $format, page: $page, readings: $readings, saveToken: $saveToken, targetDate: $targetDate, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -517,6 +547,10 @@ class ReportsResource extends BaseResource
      * @param bool|null $readings
      *   Whether the report carries its written readings. false keeps the charts, tables and key
      *   figures and leaves out every interpretation, for a chart-only report at the same cost.
+     * @param string|null $saveToken
+     *   The saveToken an earlier response returned. Send it with the same request in another format
+     *   within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not
+     *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
      *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
@@ -531,10 +565,11 @@ class ReportsResource extends BaseResource
         ?string $houseSystem = null,
         ?array $page = null,
         ?bool $readings = null,
+        ?string $saveToken = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateSynastryReportRequest(person1: $person1, person2: $person2, branding: $branding, format: $format, houseSystem: $houseSystem, page: $page, readings: $readings, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateSynastryReportRequest(person1: $person1, person2: $person2, branding: $branding, format: $format, houseSystem: $houseSystem, page: $page, readings: $readings, saveToken: $saveToken, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -561,6 +596,10 @@ class ReportsResource extends BaseResource
      * @param bool|null $readings
      *   Whether the report carries its written readings. false keeps the charts, tables and key
      *   figures and leaves out every interpretation, for a chart-only report at the same cost.
+     * @param string|null $saveToken
+     *   The saveToken an earlier response returned. Send it with the same request in another format
+     *   within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not
+     *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $seed
      *   Optional seed for a reproducible draw: the same seed and spread always produce the same
      *   report. Omit for a random draw; the report prints the seed it used.
@@ -579,12 +618,13 @@ class ReportsResource extends BaseResource
         ?array $page = null,
         ?string $question = null,
         ?bool $readings = null,
+        ?string $saveToken = null,
         ?string $seed = null,
         ?string $spread = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateTarotReportRequest(branding: $branding, format: $format, page: $page, question: $question, readings: $readings, seed: $seed, spread: $spread, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateTarotReportRequest(branding: $branding, format: $format, page: $page, question: $question, readings: $readings, saveToken: $saveToken, seed: $seed, spread: $spread, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -640,6 +680,10 @@ class ReportsResource extends BaseResource
      * @param bool|null $readings
      *   Whether the report carries its written readings. false keeps the charts, tables and key
      *   figures and leaves out every interpretation, for a chart-only report at the same cost.
+     * @param string|null $saveToken
+     *   The saveToken an earlier response returned. Send it with the same request in another format
+     *   within 30 minutes, for example the PDF of a report just shown as HTML, and that call is not
+     *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
      *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
@@ -658,10 +702,11 @@ class ReportsResource extends BaseResource
         ?string $houseSystem = null,
         ?array $page = null,
         ?bool $readings = null,
+        ?string $saveToken = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateYearlyForecastReportRequest(date: $date, latitude: $latitude, longitude: $longitude, time: $time, timezone: $timezone, year: $year, branding: $branding, format: $format, houseSystem: $houseSystem, page: $page, readings: $readings, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\GenerateYearlyForecastReportRequest(date: $date, latitude: $latitude, longitude: $longitude, time: $time, timezone: $timezone, year: $year, branding: $branding, format: $format, houseSystem: $houseSystem, page: $page, readings: $readings, saveToken: $saveToken, lang: $lang);
 
         return $this->callRequest($request);
     }

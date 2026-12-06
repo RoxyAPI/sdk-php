@@ -725,10 +725,12 @@ class VedicAstrologyResource extends BaseResource
      * classical Gochara uses, and natalHouse is counted from the Lagna. Also returns graha drishti
      * onto the natal grahas (7th for every graha, plus Mars 4th and 8th, Jupiter 5th and 9th,
      * Saturn 3rd and 10th), degree-based angular aspects with orbs, the Gochara Kaksha verdict,
-     * and highlighted transits from the slow-moving grahas (Jupiter, Saturn, Rahu, Ketu).
-     * Essential for timing predictions, event forecasting, and understanding current planetary
-     * influences. Transit analysis API, gochar calculator, vedic transit predictions, Chandra
-     * Lagna gochara, graha drishti.
+     * and highlighted transits from the slow-moving grahas (Jupiter, Saturn, Rahu, Ketu). The
+     * interpretation reads the whole gochara from the natal Moon, and each highlighted transit
+     * carries its own reading with the months its graha entered and leaves the sign, in the
+     * requested language. Essential for timing predictions, event forecasting, and understanding
+     * current planetary influences. Transit analysis API, gochar calculator, vedic transit
+     * predictions, Chandra Lagna gochara, graha drishti.
      *
      * POST /vedic-astrology/transit
      *
@@ -759,6 +761,10 @@ class VedicAstrologyResource extends BaseResource
      * @param string|null $transitTime
      *   Transit time in HH:MM:SS format (24-hour). Affects fast-moving planets like Moon. Defaults
      *   to noon.
+     * @param string|null $lang
+     *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
+     *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
+     *   language returns English.
      *
      * @return array<string, mixed>
      */
@@ -770,10 +776,11 @@ class VedicAstrologyResource extends BaseResource
         string $transitDate,
         ?string $coordinateSystem = null,
         mixed $timezone = null,
-        ?string $transitTime = null
+        ?string $transitTime = null,
+        ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\CalculateTransitRequest(birthDate: $birthDate, birthTime: $birthTime, latitude: $latitude, longitude: $longitude, transitDate: $transitDate, coordinateSystem: $coordinateSystem, timezone: $timezone, transitTime: $transitTime);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\CalculateTransitRequest(birthDate: $birthDate, birthTime: $birthTime, latitude: $latitude, longitude: $longitude, transitDate: $transitDate, coordinateSystem: $coordinateSystem, timezone: $timezone, transitTime: $transitTime, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -1575,7 +1582,8 @@ class VedicAstrologyResource extends BaseResource
      *   becomes 2026-03-05). Impossible calendar dates are rejected. Calculations that read
      *   planetary positions support 1550-01-02 to 2650-01-22; outside that span they answer 400 with
      *   code date_out_of_range, and a calculation that reads a window around the date (a sunrise
-     *   search, a run of days) may answer the same 400 for a date within a few days of either end.
+     *   search, a run of days, the stay of a planet in its sign) may answer the same 400 for a date
+     *   near either end.
      * @param float $latitude
      *   Observer latitude in decimal degrees. Determines sunrise and sunset times which define
      *   day/night boundaries for muhurta calculations.
@@ -1724,7 +1732,8 @@ class VedicAstrologyResource extends BaseResource
      *   becomes 2026-03-05). Impossible calendar dates are rejected. Calculations that read
      *   planetary positions support 1550-01-02 to 2650-01-22; outside that span they answer 400 with
      *   code date_out_of_range, and a calculation that reads a window around the date (a sunrise
-     *   search, a run of days) may answer the same 400 for a date within a few days of either end.
+     *   search, a run of days, the stay of a planet in its sign) may answer the same 400 for a date
+     *   near either end.
      * @param float $latitude
      *   Observer latitude in decimal degrees. Determines sunrise and sunset times which define
      *   day/night boundaries for muhurta calculations.
@@ -1864,7 +1873,8 @@ class VedicAstrologyResource extends BaseResource
      *   becomes 2026-03-05). Impossible calendar dates are rejected. Calculations that read
      *   planetary positions support 1550-01-02 to 2650-01-22; outside that span they answer 400 with
      *   code date_out_of_range, and a calculation that reads a window around the date (a sunrise
-     *   search, a run of days) may answer the same 400 for a date within a few days of either end.
+     *   search, a run of days, the stay of a planet in its sign) may answer the same 400 for a date
+     *   near either end.
      * @param float $latitude
      *   Observer latitude in decimal degrees. Determines sunrise and sunset times which define
      *   day/night boundaries for muhurta calculations.

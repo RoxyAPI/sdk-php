@@ -39,6 +39,7 @@ class GenerateMatchmakingReportRequest extends Request implements HasBody
         public readonly ?string $format = null,
         public readonly ?array $page = null,
         public readonly ?bool $readings = null,
+        public readonly ?string $saveToken = null,
         public readonly ?string $lang = null,
     ) {
     }
@@ -73,6 +74,9 @@ class GenerateMatchmakingReportRequest extends Request implements HasBody
         $body['person2'] = $this->person2;
         if ($this->readings !== null) {
             $body['readings'] = $this->readings;
+        }
+        if ($this->saveToken !== null) {
+            $body['saveToken'] = $this->saveToken;
         }
 
         return $body;
