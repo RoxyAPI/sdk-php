@@ -21,8 +21,9 @@ use Saloon\Traits\Body\HasJsonBody;
  * channels the dynamic between the two people is classified as electromagnetic, dominance,
  * compromise, or companionship, the four mechanics of how two designs meet. Returns every
  * active gate for each person, including hanging gates, the nine centers as defined or open in
- * the combined bodygraph with which person defines each, the combined definition, and a count
- * of each dynamic. Built for relationship, dating, and coaching tools.
+ * the combined bodygraph with which person defines each, the combined definition, a count of
+ * each dynamic, and a second-person reading of the pair. Built for relationship, dating, and
+ * coaching tools.
  *
  * POST /human-design/connection
  */

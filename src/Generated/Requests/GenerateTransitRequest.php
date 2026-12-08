@@ -22,10 +22,10 @@ use Saloon\Traits\Body\HasJsonBody;
  * activations with gate and line, the channels the transit completes beyond the natal
  * definition split into personal channels where the transit supplies the partner gate of a
  * natal gate and educational channels where the transit supplies both gates, the natally open
- * centers those channels temporarily define, and a short factual summary. A transit is a
- * single moment, so there is no Design side. When date and time are omitted the overlay is
- * computed for now in UTC. Built for daily Human Design apps, transit widgets, and
- * notification tools.
+ * centers those channels temporarily define, a short factual summary, and a second-person
+ * reading of the transit for this chart. A transit is a single moment, so there is no Design
+ * side. When date and time are omitted the overlay is computed for now in UTC. Built for daily
+ * Human Design apps, transit widgets, and notification tools.
  *
  * POST /human-design/transit
  */

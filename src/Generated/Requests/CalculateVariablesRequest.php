@@ -24,7 +24,8 @@ use Saloon\Traits\Body\HasJsonBody;
  * the advanced Rave Variables and Primary Health System layer beneath Type, Strategy,
  * Authority, and Profile. Color, Tone, and Base shift with tiny differences in birth time, so
  * each arrow carries a confidence flag that turns false near a Color or Tone boundary, and a
- * precise birth time is essential. Built for Human Design apps offering PHS, diet,
+ * precise birth time is essential. Leads with an interpretation that reads the four arrows as
+ * one person, in second person. Built for Human Design apps offering Primary Health System,
  * environment, and Rave Psychology readings.
  *
  * POST /human-design/variables

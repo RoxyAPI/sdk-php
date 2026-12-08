@@ -162,8 +162,9 @@ class HumanDesignResource extends BaseResource
      * channels the dynamic between the two people is classified as electromagnetic, dominance,
      * compromise, or companionship, the four mechanics of how two designs meet. Returns every
      * active gate for each person, including hanging gates, the nine centers as defined or open in
-     * the combined bodygraph with which person defines each, the combined definition, and a count
-     * of each dynamic. Built for relationship, dating, and coaching tools.
+     * the combined bodygraph with which person defines each, the combined definition, a count of
+     * each dynamic, and a second-person reading of the pair. Built for relationship, dating, and
+     * coaching tools.
      *
      * POST /human-design/connection
      *
@@ -264,10 +265,10 @@ class HumanDesignResource extends BaseResource
      * people. The Penta is a trans-auric form built from a fixed set of six channels running only
      * between the Sacral, the G Center, and the Throat. It reports which of the twelve Penta gates
      * are filled and by whom, which of the six channels are defined Strengths, the upper
-     * leadership channels versus the lower generative channels, the 2/14 material core, and the
-     * functional gaps where no member supplies a role. Built for team, family, and group analysis
-     * tools. Below three people no Penta forms and above five a second Penta emerges, so the group
-     * size must be three to five.
+     * leadership channels versus the lower generative channels, the 2/14 material core, the
+     * functional gaps where no member supplies a role, and a second-person reading of the group.
+     * Built for team, family, and group analysis tools. Below three people no Penta forms and
+     * above five a second Penta emerges, so the group size must be three to five.
      *
      * POST /human-design/penta
      *
@@ -437,7 +438,8 @@ class HumanDesignResource extends BaseResource
      * the advanced Rave Variables and Primary Health System layer beneath Type, Strategy,
      * Authority, and Profile. Color, Tone, and Base shift with tiny differences in birth time, so
      * each arrow carries a confidence flag that turns false near a Color or Tone boundary, and a
-     * precise birth time is essential. Built for Human Design apps offering PHS, diet,
+     * precise birth time is essential. Leads with an interpretation that reads the four arrows as
+     * one person, in second person. Built for Human Design apps offering Primary Health System,
      * environment, and Rave Psychology readings.
      *
      * POST /human-design/variables
@@ -578,10 +580,10 @@ class HumanDesignResource extends BaseResource
      * activations with gate and line, the channels the transit completes beyond the natal
      * definition split into personal channels where the transit supplies the partner gate of a
      * natal gate and educational channels where the transit supplies both gates, the natally open
-     * centers those channels temporarily define, and a short factual summary. A transit is a
-     * single moment, so there is no Design side. When date and time are omitted the overlay is
-     * computed for now in UTC. Built for daily Human Design apps, transit widgets, and
-     * notification tools.
+     * centers those channels temporarily define, a short factual summary, and a second-person
+     * reading of the transit for this chart. A transit is a single moment, so there is no Design
+     * side. When date and time are omitted the overlay is computed for now in UTC. Built for daily
+     * Human Design apps, transit widgets, and notification tools.
      *
      * POST /human-design/transit
      *

@@ -21,10 +21,10 @@ use Saloon\Traits\Body\HasJsonBody;
  * people. The Penta is a trans-auric form built from a fixed set of six channels running only
  * between the Sacral, the G Center, and the Throat. It reports which of the twelve Penta gates
  * are filled and by whom, which of the six channels are defined Strengths, the upper
- * leadership channels versus the lower generative channels, the 2/14 material core, and the
- * functional gaps where no member supplies a role. Built for team, family, and group analysis
- * tools. Below three people no Penta forms and above five a second Penta emerges, so the group
- * size must be three to five.
+ * leadership channels versus the lower generative channels, the 2/14 material core, the
+ * functional gaps where no member supplies a role, and a second-person reading of the group.
+ * Built for team, family, and group analysis tools. Below three people no Penta forms and
+ * above five a second Penta emerges, so the group size must be three to five.
  *
  * POST /human-design/penta
  */
