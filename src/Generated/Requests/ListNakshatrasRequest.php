@@ -16,10 +16,10 @@ use Saloon\Http\Request;
  * List all 27 Nakshatras - Lunar Mansions Reference
  *
  * Get the complete list of 27 nakshatras (lunar mansions) in Vedic astrology. Returns names,
- * zodiac ranges, ruling planets, presiding deities, symbols, personality characteristics, and
- * traditional remedies (mantras, gemstones, rituals) for each nakshatra from Ashwini to
- * Revati. Essential for nakshatra lookup tables, dasha period calculations, muhurta selection,
- * and astrology app reference data.
+ * zodiac ranges, ruling planets, presiding deities, symbols, significations, and traditional
+ * remedies (mantras, gemstones, rituals) for each nakshatra from Ashwini to Revati. Essential
+ * for nakshatra lookup tables, dasha period calculations, muhurta selection, and astrology app
+ * reference data.
  *
  * GET /vedic-astrology/nakshatras
  */

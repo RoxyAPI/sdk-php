@@ -17,7 +17,7 @@ use Saloon\Http\Request;
  *
  * Get detailed information for a single rashi (zodiac sign) by its Vedic ID slug. Returns
  * Sanskrit name, Western equivalent, sidereal date range, symbol, governing Aditya, and
- * personality characteristics.
+ * traditional significations.
  *
  * GET /vedic-astrology/rashis/{id}
  */

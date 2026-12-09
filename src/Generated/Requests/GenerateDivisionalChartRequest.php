@@ -23,7 +23,9 @@ use Saloon\Traits\Body\HasJsonBody;
  * (D9), career (D10), parents (D12), vehicles (D16), spirituality (D20), education (D24),
  * strength (D27), misfortunes (D30), merit (D40), character (D45), and past life karma (D60).
  * Based on Brihat Parashara Hora Shastra (BPHS) Shodasha Varga system. Detects Vargottama
- * planets (same sign in D1 and selected chart).
+ * planets (same sign in D1 and selected chart). Every chart carries a reading written for this
+ * birth: the division read through its own Lagna, Lagna lord, dignities and Vargottama grahas
+ * for the life area it serves.
  *
  * POST /vedic-astrology/divisional-chart
  */

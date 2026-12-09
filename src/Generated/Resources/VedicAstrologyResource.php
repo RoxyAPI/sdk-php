@@ -1272,7 +1272,9 @@ class VedicAstrologyResource extends BaseResource
      * (D9), career (D10), parents (D12), vehicles (D16), spirituality (D20), education (D24),
      * strength (D27), misfortunes (D30), merit (D40), character (D45), and past life karma (D60).
      * Based on Brihat Parashara Hora Shastra (BPHS) Shodasha Varga system. Detects Vargottama
-     * planets (same sign in D1 and selected chart).
+     * planets (same sign in D1 and selected chart). Every chart carries a reading written for this
+     * birth: the division read through its own Lagna, Lagna lord, dignities and Vargottama grahas
+     * for the life area it serves.
      *
      * POST /vedic-astrology/divisional-chart
      *
@@ -2836,8 +2838,8 @@ class VedicAstrologyResource extends BaseResource
      *
      * Get detailed information for a single nakshatra (lunar mansion) by its ID slug, one of the
      * 27 nakshatras of Vedic astrology. Returns name, zodiac range, ruling planet, presiding
-     * deity, symbol, personality characteristics, and traditional remedies including mantras,
-     * gemstones, and rituals.
+     * deity, symbol, significations, and traditional remedies including mantras, gemstones, and
+     * rituals.
      *
      * GET /vedic-astrology/nakshatras/{id}
      *
@@ -3142,7 +3144,7 @@ class VedicAstrologyResource extends BaseResource
      *
      * Get detailed information for a single rashi (zodiac sign) by its Vedic ID slug. Returns
      * Sanskrit name, Western equivalent, sidereal date range, symbol, governing Aditya, and
-     * personality characteristics.
+     * traditional significations.
      *
      * GET /vedic-astrology/rashis/{id}
      *
@@ -3573,10 +3575,10 @@ class VedicAstrologyResource extends BaseResource
      * List all 27 Nakshatras - Lunar Mansions Reference
      *
      * Get the complete list of 27 nakshatras (lunar mansions) in Vedic astrology. Returns names,
-     * zodiac ranges, ruling planets, presiding deities, symbols, personality characteristics, and
-     * traditional remedies (mantras, gemstones, rituals) for each nakshatra from Ashwini to
-     * Revati. Essential for nakshatra lookup tables, dasha period calculations, muhurta selection,
-     * and astrology app reference data.
+     * zodiac ranges, ruling planets, presiding deities, symbols, significations, and traditional
+     * remedies (mantras, gemstones, rituals) for each nakshatra from Ashwini to Revati. Essential
+     * for nakshatra lookup tables, dasha period calculations, muhurta selection, and astrology app
+     * reference data.
      *
      * GET /vedic-astrology/nakshatras
      *
@@ -3601,7 +3603,7 @@ class VedicAstrologyResource extends BaseResource
      *
      * Get the complete list of 12 rashis (zodiac signs) in Vedic astrology. Returns Sanskrit
      * names, Western equivalents, sidereal date ranges, symbols, governing Adityas, and
-     * personality characteristics for each rashi. Reference data for Mesha through Meen. Essential
+     * traditional significations for each rashi. Reference data for Mesha through Meen. Essential
      * for zodiac sign lookup tables, astrology apps, and rashi-based UI components.
      *
      * GET /vedic-astrology/rashis
