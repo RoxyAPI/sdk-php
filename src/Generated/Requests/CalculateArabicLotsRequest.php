@@ -21,8 +21,9 @@ use Saloon\Traits\Body\HasJsonBody;
  * of Fortune, Part of Spirit, Eros, Necessity, Courage, Victory, and Nemesis. Each lot is a
  * sensitive point projected by arc from the Ascendant, with the day or night formula applied
  * automatically from the chart sect. Returns the zodiac sign, degree, exact longitude, the arc
- * used, and a plain language interpretation per lot, for Hellenistic and traditional astrology
- * apps. Built on accurate tropical chart positions, no astronomy expertise needed.
+ * used, and a written reading per lot by its sign and house and a whole-chart summary, for
+ * Hellenistic and traditional astrology apps. Built on accurate tropical chart positions, no
+ * astronomy expertise needed.
  *
  * POST /astrology/arabic-lots
  */

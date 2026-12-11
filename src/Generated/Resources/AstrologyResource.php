@@ -26,8 +26,9 @@ class AstrologyResource extends BaseResource
      * of Fortune, Part of Spirit, Eros, Necessity, Courage, Victory, and Nemesis. Each lot is a
      * sensitive point projected by arc from the Ascendant, with the day or night formula applied
      * automatically from the chart sect. Returns the zodiac sign, degree, exact longitude, the arc
-     * used, and a plain language interpretation per lot, for Hellenistic and traditional astrology
-     * apps. Built on accurate tropical chart positions, no astronomy expertise needed.
+     * used, and a written reading per lot by its sign and house and a whole-chart summary, for
+     * Hellenistic and traditional astrology apps. Built on accurate tropical chart positions, no
+     * astronomy expertise needed.
      *
      * POST /astrology/arabic-lots
      *
@@ -87,8 +88,10 @@ class AstrologyResource extends BaseResource
      * Calculate all major and minor aspects between planets for any date and time. Finds
      * conjunctions (0°), oppositions (180°), trines (120°), squares (90°), sextiles (60°), and
      * minor aspects. Returns aspect type, exact angle, orb, applying/separating status, and
-     * strength (0-100). Filter by specific planets or aspect types. Perfect for aspect tables,
-     * transit analysis, and aspect pattern detection. Uses standard Western astrology orbs.
+     * strength (0-100). Each aspect carries a reading of that pair for this birth, and one
+     * whole-chart line reads the balance of the aspects. Filter by specific planets or aspect
+     * types. Perfect for aspect tables, transit analysis, and aspect pattern detection. Uses
+     * standard Western astrology orbs.
      *
      * POST /astrology/aspects
      *
@@ -102,6 +105,13 @@ class AstrologyResource extends BaseResource
      *   name is resolved to the offset in force at the given date and time.
      * @param array|null $aspectTypes
      *   Optional: specific aspect types to find (defaults to all 9)
+     * @param float|null $latitude
+     *   Optional birth latitude in decimal degrees (-90 to 90). Positions and aspects do not depend
+     *   on it; send the latitude and longitude given to POST /astrology/natal-chart and every aspect
+     *   reads exactly as that chart reads it.
+     * @param float|null $longitude
+     *   Optional birth longitude in decimal degrees (-180 to 180), sent with latitude so the aspect
+     *   readings match the natal chart of the same birth.
      * @param array|null $planets
      *   Optional: specific bodies to calculate aspects for (defaults to all 14: the 10 classical
      *   planets, the lunar nodes, Chiron, and Black Moon Lilith)
@@ -117,11 +127,13 @@ class AstrologyResource extends BaseResource
         string $time,
         mixed $timezone,
         ?array $aspectTypes = null,
+        ?float $latitude = null,
+        ?float $longitude = null,
         ?array $planets = null,
         ?string $lang = null
     ): array
     {
-        $request = new \RoxyAPI\Sdk\Generated\Requests\CalculateAspectsRequest(date: $date, time: $time, timezone: $timezone, aspectTypes: $aspectTypes, planets: $planets, lang: $lang);
+        $request = new \RoxyAPI\Sdk\Generated\Requests\CalculateAspectsRequest(date: $date, time: $time, timezone: $timezone, aspectTypes: $aspectTypes, latitude: $latitude, longitude: $longitude, planets: $planets, lang: $lang);
 
         return $this->callRequest($request);
     }
@@ -663,9 +675,10 @@ class AstrologyResource extends BaseResource
      * Calculate Black Moon Lilith for any birth chart, both the mean lunar apogee, the steady and
      * most widely used point, and the true or osculating apogee, the exact position that can shift
      * sign and turn retrograde. Returns the zodiac sign, degree, house, ecliptic longitude and
-     * latitude, daily speed, retrograde flag, and a plain language interpretation for each
-     * variant. Built for natal astrology apps and AI agents exploring the wild, suppressed, and
-     * reclaimed self that Lilith represents.
+     * latitude, daily speed and retrograde flag for each variant, a Lilith reading by sign and
+     * house, a line on what the true apogee adds beside the mean, and a whole-chart summary. Built
+     * for natal astrology apps and AI agents exploring the independent, instinctive self that
+     * Lilith represents.
      *
      * POST /astrology/lilith
      *

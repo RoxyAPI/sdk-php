@@ -512,9 +512,9 @@ class NumerologyResource extends BaseResource
      * Calculate the Personal Year number from a birth month and day with Pythagorean numerology,
      * the 1 to 9 cycle that sets the theme of a calendar year. The year is the one sent, or the
      * current UTC year when omitted, and it turns over on 1 January; the birth year is not needed.
-     * The response returns the place in the nine-year cycle, the theme, a forecast, opportunities,
-     * challenges and advice in the language set by lang. Built for yearly planning features, New
-     * Year content, coaching tools and AI agents.
+     * The response returns the place in the nine-year cycle, the theme, a forecast and advice read
+     * against the Birth Day, and the opportunities and challenges of the year, in the language set
+     * by lang. Built for yearly planning features, New Year content, coaching tools and AI agents.
      *
      * POST /numerology/personal-year
      *
@@ -630,10 +630,11 @@ class NumerologyResource extends BaseResource
      * Challenges with their ages, Karmic Lessons, karmic debt in all five positions, Hidden
      * Passion, Subconscious Self, Cornerstone, Capstone and First Vowel, the Birth Day profile for
      * the exact day, lucky associations, the Maturity activation status, the Personal Year with
-     * the current Personal Month, and a written summary, in the language set by lang. The age
-     * behind the Maturity status, the Personal Month and the Personal Year are read on targetDate,
-     * the current UTC date when omitted, and currentYear overrides the Personal Year alone. Built
-     * for full numerology readings, PDF reports, onboarding profiles and AI agents.
+     * the current Personal Month, a written summary, and a full written reading that reads the
+     * numbers together, in the language set by lang. The age behind the Maturity status, the
+     * Personal Month and the Personal Year are read on targetDate, the current UTC date when
+     * omitted, and currentYear overrides the Personal Year alone. Built for full numerology
+     * readings, PDF reports, onboarding profiles and AI agents.
      *
      * POST /numerology/chart
      *

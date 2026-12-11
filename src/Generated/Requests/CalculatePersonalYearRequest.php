@@ -20,9 +20,9 @@ use Saloon\Traits\Body\HasJsonBody;
  * Calculate the Personal Year number from a birth month and day with Pythagorean numerology,
  * the 1 to 9 cycle that sets the theme of a calendar year. The year is the one sent, or the
  * current UTC year when omitted, and it turns over on 1 January; the birth year is not needed.
- * The response returns the place in the nine-year cycle, the theme, a forecast, opportunities,
- * challenges and advice in the language set by lang. Built for yearly planning features, New
- * Year content, coaching tools and AI agents.
+ * The response returns the place in the nine-year cycle, the theme, a forecast and advice read
+ * against the Birth Day, and the opportunities and challenges of the year, in the language set
+ * by lang. Built for yearly planning features, New Year content, coaching tools and AI agents.
  *
  * POST /numerology/personal-year
  */

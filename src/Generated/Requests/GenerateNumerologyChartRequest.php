@@ -23,10 +23,11 @@ use Saloon\Traits\Body\HasJsonBody;
  * Challenges with their ages, Karmic Lessons, karmic debt in all five positions, Hidden
  * Passion, Subconscious Self, Cornerstone, Capstone and First Vowel, the Birth Day profile for
  * the exact day, lucky associations, the Maturity activation status, the Personal Year with
- * the current Personal Month, and a written summary, in the language set by lang. The age
- * behind the Maturity status, the Personal Month and the Personal Year are read on targetDate,
- * the current UTC date when omitted, and currentYear overrides the Personal Year alone. Built
- * for full numerology readings, PDF reports, onboarding profiles and AI agents.
+ * the current Personal Month, a written summary, and a full written reading that reads the
+ * numbers together, in the language set by lang. The age behind the Maturity status, the
+ * Personal Month and the Personal Year are read on targetDate, the current UTC date when
+ * omitted, and currentYear overrides the Personal Year alone. Built for full numerology
+ * readings, PDF reports, onboarding profiles and AI agents.
  *
  * POST /numerology/chart
  */

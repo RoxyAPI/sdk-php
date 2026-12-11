@@ -20,9 +20,10 @@ use Saloon\Traits\Body\HasJsonBody;
  * Calculate Black Moon Lilith for any birth chart, both the mean lunar apogee, the steady and
  * most widely used point, and the true or osculating apogee, the exact position that can shift
  * sign and turn retrograde. Returns the zodiac sign, degree, house, ecliptic longitude and
- * latitude, daily speed, retrograde flag, and a plain language interpretation for each
- * variant. Built for natal astrology apps and AI agents exploring the wild, suppressed, and
- * reclaimed self that Lilith represents.
+ * latitude, daily speed and retrograde flag for each variant, a Lilith reading by sign and
+ * house, a line on what the true apogee adds beside the mean, and a whole-chart summary. Built
+ * for natal astrology apps and AI agents exploring the independent, instinctive self that
+ * Lilith represents.
  *
  * POST /astrology/lilith
  */

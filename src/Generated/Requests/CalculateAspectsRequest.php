@@ -20,8 +20,10 @@ use Saloon\Traits\Body\HasJsonBody;
  * Calculate all major and minor aspects between planets for any date and time. Finds
  * conjunctions (0°), oppositions (180°), trines (120°), squares (90°), sextiles (60°), and
  * minor aspects. Returns aspect type, exact angle, orb, applying/separating status, and
- * strength (0-100). Filter by specific planets or aspect types. Perfect for aspect tables,
- * transit analysis, and aspect pattern detection. Uses standard Western astrology orbs.
+ * strength (0-100). Each aspect carries a reading of that pair for this birth, and one
+ * whole-chart line reads the balance of the aspects. Filter by specific planets or aspect
+ * types. Perfect for aspect tables, transit analysis, and aspect pattern detection. Uses
+ * standard Western astrology orbs.
  *
  * POST /astrology/aspects
  */
@@ -36,6 +38,8 @@ class CalculateAspectsRequest extends Request implements HasBody
         public readonly string $time,
         public readonly mixed $timezone,
         public readonly ?array $aspectTypes = null,
+        public readonly ?float $latitude = null,
+        public readonly ?float $longitude = null,
         public readonly ?array $planets = null,
         public readonly ?string $lang = null,
     ) {
@@ -56,6 +60,12 @@ class CalculateAspectsRequest extends Request implements HasBody
             $body['aspectTypes'] = $this->aspectTypes;
         }
         $body['date'] = $this->date;
+        if ($this->latitude !== null) {
+            $body['latitude'] = $this->latitude;
+        }
+        if ($this->longitude !== null) {
+            $body['longitude'] = $this->longitude;
+        }
         if ($this->planets !== null) {
             $body['planets'] = $this->planets;
         }
