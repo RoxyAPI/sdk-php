@@ -45,6 +45,8 @@ jobs:
             exit 1
           fi
 
+      # The supported floor: the regenerated SDK is tested where its oldest consumers run it.
+      # No Pint step: a release changes only generated files, which Pint never formats.
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.2'
@@ -93,10 +95,6 @@ jobs:
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-
-      - name: Lint
-        if: steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
-        run: vendor/bin/pint --test
 
       - name: Static analysis
         if: steps.diff.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'

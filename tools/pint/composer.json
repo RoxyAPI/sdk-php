@@ -1,0 +1,12 @@
+{
+    "name": "roxyapi/sdk-tool-pint",
+    "description": "Pint, installed apart from the SDK so its PHP floor never constrains the versions the SDK supports.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "laravel/pint": "^1.32.2"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

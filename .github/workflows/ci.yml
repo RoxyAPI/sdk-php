@@ -15,6 +15,11 @@ jobs:
     strategy:
       matrix:
         php: ['8.2', '8.3', '8.4']
+        # The single-version checks run on the newest leg: dev tools may require more than the
+        # supported floor, which only the SDK itself and its tests must honour.
+        include:
+          - php: '8.4'
+            checks: true
     steps:
       - uses: actions/checkout@v7
 
@@ -34,7 +39,7 @@ jobs:
       # spec itself is the job of the release workflow. generate.mjs also runs sync-docs.mjs,
       # so README.md and AGENTS.md are asserted in the same diff rather than by a second run.
       - name: Codegen drift check
-        if: matrix.php == '8.2'
+        if: matrix.checks
         env:
           ROXYAPI_SPEC_FILE: specs/openapi.json
         run: |
@@ -43,11 +48,11 @@ jobs:
             || { echo 'codegen drift: commit the regenerated files'; exit 1; }
 
       - name: Lint
-        if: matrix.php == '8.2'
-        run: vendor/bin/pint --test
+        if: matrix.checks
+        run: composer pint -- --test
 
       - name: Static analysis
-        if: matrix.php == '8.2'
+        if: matrix.checks
         run: vendor/bin/phpstan analyse --no-progress --memory-limit=512M
 
       - name: Test

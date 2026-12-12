@@ -42,7 +42,6 @@
         "saloonphp/saloon": "^4.0"
     },
     "require-dev": {
-        "laravel/pint": "^1.18",
         "pestphp/pest": "^3.8",
         "phpstan/phpstan": "^2.1"
     },
@@ -61,11 +60,15 @@
     },
     "scripts": {
         "test": "pest",
+        "pint": [
+            "@composer install --working-dir=tools/pint --no-interaction --no-progress @no_additional_args",
+            "tools/pint/vendor/bin/pint"
+        ],
         "lint": [
-            "pint --test",
+            "@pint --test",
             "phpstan analyse --no-progress --memory-limit=512M"
         ],
-        "format": "pint",
+        "format": "@pint",
         "stan": "phpstan analyse --no-progress --memory-limit=512M"
     },
     "config": {

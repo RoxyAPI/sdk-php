@@ -15,6 +15,12 @@ updates:
       - dependency-name: "pestphp/pest"
         update-types: ["version-update:semver-major"]
 
+  # Pint lives apart from the SDK (tools/pint) because its PHP floor sits above the supported one.
+  - package-ecosystem: composer
+    directory: /tools/pint
+    schedule:
+      interval: weekly
+
   - package-ecosystem: github-actions
     directory: /
     schedule:

@@ -10,7 +10,7 @@ pre-commit:
         - src/ErrorCode.php
         - src/Roxy.php
         - src/Version.php
-      run: vendor/bin/pint {staged_files}
+      run: composer pint -- {staged_files}
       stage_fixed: true
     docs-sync:
       glob: "{specs/openapi.json,scripts/namespace.mjs,scripts/tag-descriptions.mjs,scripts/sync-docs.mjs}"
@@ -21,7 +21,7 @@ pre-push:
   parallel: false
   commands:
     pint:
-      run: vendor/bin/pint --test
+      run: composer pint -- --test
       priority: 1
     phpstan:
       run: vendor/bin/phpstan analyse --no-progress --memory-limit=512M
