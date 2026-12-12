@@ -9,5 +9,5 @@ namespace RoxyAPI\Sdk;
  */
 final class Version
 {
-    public const VERSION = '1.2.20';
+    public const VERSION = '1.2.21';
 }
