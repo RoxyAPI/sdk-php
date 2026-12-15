@@ -103,8 +103,8 @@ function langFacts() {
 function renderLangs(terse) {
 	const { codes, count, fallback, supported, englishOnly } = langFacts();
 	const note = terse
-		? `${count} languages: ${codes}.${fallback} Supported: ${supported}. English-only: ${englishOnly}.`
-		: `Interpretations and editorial text are available in ${count} languages: ${codes}. Pass \`lang:\` as a named argument on any supported method.${fallback} Supported: ${supported}. English-only: ${englishOnly}. Languages without translations yet fall back to English.`;
+		? `${count}+ languages: ${codes}.${fallback} Supported: ${supported}. English-only: ${englishOnly}.`
+		: `Interpretations and editorial text are available in ${count}+ languages: ${codes}. Pass \`lang:\` as a named argument on any supported method.${fallback} Supported: ${supported}. English-only: ${englishOnly}. Languages without translations yet fall back to English.`;
 	return [LANGS_BEGIN, note, LANGS_END].join('\n');
 }
 

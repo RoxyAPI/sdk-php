@@ -1,6 +1,6 @@
 {
     "name": "roxyapi/sdk",
-    "description": "Official PHP SDK for RoxyAPI: Western and Vedic astrology, astrology forecast, human design, Chinese astrology, feng shui, Mesoamerican astrology, vastu, numerology, kabbalah, tarot, biorhythm, ayurveda, I Ching, crystals, dreams, angel numbers, and location behind one API key.",
+    "description": "Astrology API SDK for PHP: natal charts, horoscopes, Vedic kundli, tarot, numerology, human design and 18+ domains on one key. Typed, MCP ready.",
     "type": "library",
     "license": "MIT",
     "homepage": "https://roxyapi.com",
@@ -31,6 +31,8 @@
         "angel-numbers",
         "horoscope",
         "natal-chart",
+        "birth-chart",
+        "vedic",
         "kundli",
         "geocoding",
         "spiritual",
