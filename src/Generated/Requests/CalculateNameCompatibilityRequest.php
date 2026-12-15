@@ -20,9 +20,10 @@ use Saloon\Traits\Body\HasJsonBody;
  * Score two names against each other in gematria and return both profiles, the ciphers they
  * agree on, and a composite with every component and its maximum published beside it. Equal
  * value under the standard reading is the one relation the classical method actually works
- * with and it carries the largest weight; the rest of the composite is ours and the response
- * says so, so a caller can recompute or ignore it. Built for name compatibility features,
- * relationship content and any product that wants a number it can show the arithmetic for.
+ * with and it carries the largest weight; the rest of the composite, read from the sephirah
+ * each value points at and the pillars of the Tree of Life, is ours and the response says so,
+ * so a caller can recompute or ignore it. Built for name compatibility features, relationship
+ * content and any product that wants a number it can show the arithmetic for.
  *
  * POST /kabbalah/compatibility
  */

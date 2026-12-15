@@ -2064,10 +2064,14 @@ class VedicAstrologyResource extends BaseResource
      *   windows cover this date from midnight to midnight.
      * @param array|null $gainHouses
      *   Houses whose significators count as gain, 1 to 12. Defaults to the convention, 2 and 11.
-     *   Override it to run your own school: the two lists may not share a house.
+     *   Pass gainHouses [2,6,11] and lossHouses [5,8,12] to read the money groups of K.S.
+     *   Krishnamurti, KP Reader VI (Horary Astrology), the loss group being the gain group counted
+     *   from the 7th. Override it to run your own school: the two lists may not share a house.
      * @param array|null $lossHouses
-     *   Houses whose significators count as loss, 1 to 12. Defaults to the convention, 6 and 8 and
-     *   12. Override it to run your own school: the two lists may not share a house.
+     *   Houses whose significators count as loss, 1 to 12. Defaults to the convention, 6, 8, and 12.
+     *   Pass gainHouses [2,6,11] and lossHouses [5,8,12] to read the money groups of K.S.
+     *   Krishnamurti, KP Reader VI (Horary Astrology), the loss group being the gain group counted
+     *   from the 7th. Override it to run your own school: the two lists may not share a house.
      * @param string|null $nodeType
      *   Lunar node convention. "mean" is the smoothed average node, which always moves retrograde;
      *   "true" is the osculating node, which tracks the real perturbed node, oscillates up to about

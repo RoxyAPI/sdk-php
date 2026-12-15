@@ -18,11 +18,11 @@ use Saloon\Traits\Body\HasJsonBody;
  * Mayan nawal compatibility - Tzolkin pair analysis API
  *
  * Mayan compatibility between two birth dates, published as its parts rather than as a
- * verdict: both nawals with their coefficients and trecenas, the five structural ties the pair
- * either has or does not, the weight each tie carries, and a composite score built from them.
- * Built for matchmaking features, relationship reports and compatibility widgets that need to
- * show their working. The scoring weights are stated on every response so a caller can
- * re-derive the number or replace it.
+ * verdict: both nawals with their coefficients and trecenas, the five structural ties and the
+ * one contrast the pair either has or does not, the weight each carries, and a composite score
+ * built from them. Built for matchmaking features, relationship reports and compatibility
+ * widgets that need to show their working. The scoring weights are stated on every response so
+ * a caller can re-derive the number or replace it.
  *
  * POST /mesoamerican-astrology/mayan/compatibility
  */
