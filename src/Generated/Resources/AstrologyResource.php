@@ -938,9 +938,9 @@ class AstrologyResource extends BaseResource
      * @param float $longitude
      *   Longitude of the return location in decimal degrees (-180 to 180).
      * @param string $planet
-     *   Planet for the return calculation. Supports Mercury (~88 days), Venus (~225 days), Mars
-     *   (~687 days), Jupiter (~12 years), and Saturn (~29 years). Saturn return is a major life
-     *   milestone in Western astrology.
+     *   Planet for the return calculation. Time between returns as seen from Earth: Mercury ~1 year,
+     *   Venus ~1 year, Mars ~687 days (~1.9 years), Jupiter ~12 years, Saturn ~29 years. Saturn
+     *   return is a major life milestone in Western astrology.
      * @param mixed $timezone
      *   Decimal hours from UTC OR IANA name (e.g. "America/New_York"). IANA resolved to the
      *   DST-correct offset for the birthDate. Output datetime is adjusted to this timezone.
