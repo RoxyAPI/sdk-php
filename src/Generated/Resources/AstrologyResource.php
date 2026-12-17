@@ -543,9 +543,9 @@ class AstrologyResource extends BaseResource
      *   pass "mean" to match one. Nothing else in the chart changes, and the two agree on the sign
      *   except when the node sits within about 1.8 degrees of a cusp. Defaults to "true".
      * @param string|null $include
-     *   Optional comma separated list of extra bodies to plot beyond the ten classical planets.
-     *   Allowed values: north-node, chiron, lilith. north-node is the mean lunar node. Unknown
-     *   values are ignored. Defaults to none.
+     *   Optional comma separated list of extra bodies to plot beyond the ten planets (Sun through
+     *   Pluto). Allowed values: north-node, chiron, lilith. north-node is the mean lunar node.
+     *   Unknown values are ignored. Defaults to none.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -761,9 +761,9 @@ class AstrologyResource extends BaseResource
      *   Decimal hours from UTC (e.g. -5 for EST, 5.5 for IST, 9 for JST) OR IANA name (e.g.
      *   "America/New_York"). IANA resolved to the offset in force at the birth date and time.
      * @param string|null $include
-     *   Optional comma-separated extra bodies to add beyond the 10 classical planets. Allowed
-     *   values: north-node, chiron, lilith. north-node is the mean lunar node. Omit to return the 10
-     *   classical planets only.
+     *   Optional comma-separated extra bodies to add beyond the 10 planets (Sun through Pluto).
+     *   Allowed values: north-node, chiron, lilith. north-node is the mean lunar node. Omit to
+     *   return the 10 planets only.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
