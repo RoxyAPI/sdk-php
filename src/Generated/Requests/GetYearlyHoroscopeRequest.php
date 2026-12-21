@@ -16,16 +16,15 @@ use Saloon\Http\Request;
  * Yearly horoscope by zodiac sign - Year ahead forecast with themes, key periods, eclipses and
  * retrogrades
  *
- * Get the year ahead for any zodiac sign, as a long-form column plus the structured arrays a
- * year-ahead page is built from: the slow-body themes that set the backdrop, a dated key
- * period for each of the twelve houses, the best month for love, career, health and finance,
- * and every eclipse and every retrograde and direct station with the house it falls in for
- * this sign. Love, career, health, finance and advice cover the whole year, and the dated
- * events and standing planet positions behind the copy come back beside it so an editor can
- * check the piece before it runs. Omit the year for the one in progress, or pass any year from
- * 1900 to 2100 to build an archive or a forecast ahead of time. Composed in 8 languages (en,
- * tr, de, es, hi, pt, fr, ru); zh-Hans and zh-Hant read English. Yearly horoscope API, year
- * ahead astrology, annual zodiac forecast, eclipse and retrograde calendar.
+ * The year ahead for any zodiac sign as a long-form columnist reading, with a focus topic to
+ * route on and every array a year-ahead page needs. It returns slow-body themes, a key period
+ * for each house, the best month for love, career, health and finance, every eclipse and
+ * station placed in its house, and the dated events and planet positions behind the copy, so
+ * the same sign and year always returns the same checkable text. Omit the year for the one in
+ * progress, or pass any year from 1900 to 2100 to build an archive or plan ahead. Composed in
+ * 8 languages (en, tr, de, es, hi, pt, fr, ru); zh-Hans and zh-Hant read English. Yearly
+ * horoscope API, year ahead astrology, annual zodiac forecast, eclipse and retrograde
+ * calendar.
  *
  * GET /astrology/horoscope/{sign}/yearly
  */

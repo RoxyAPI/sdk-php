@@ -15,19 +15,14 @@ use Saloon\Http\Request;
 /**
  * Daily horoscope by zodiac sign - Transit-based editorial columns
  *
- * A publish-ready column for any zodiac sign, built from the dated transits over it. Each
- * response returns those events and the standing position of every planet, so every date and
- * claim can be fact-checked. The reading names the aspects, sign ingresses, lunations and
- * retrograde stations driving it and reads each into the whole-sign houses of that sign, so
- * every sign gets different content rather than one blurb reused twelve times. Alongside the
- * column come overview, love, career, health, finance and advice, the active transits, Moon
- * sign and phase, an energy rating, lucky number and color, and compatible signs. No language
- * model is involved, so a given sign and date always returns the same text and a piece
- * scheduled months ahead is the piece that runs. The day is read on a clock you choose, UTC by
- * default, so a transit the evening before in the timezone of the end user is never called
- * today. Pass date for editorial scheduling, or timezone for the local day of the end user.
- * Composed in 8 languages (en, tr, de, es, hi, pt, fr, ru); zh-Hans and zh-Hant read English.
- * Daily horoscope API, zodiac forecast, sun sign horoscope, astrology prediction.
+ * A publish-ready daily horoscope for any zodiac sign, written like a seasoned columnist from
+ * the real transits over that sign. It comes with a focus topic to route your own content on,
+ * overview, love, career, health, finance and advice, and the dated events and planet
+ * positions behind every claim, with no language model involved, so the same sign and date
+ * always returns the same checkable text. Pass date to schedule ahead and timezone to read the
+ * day on the clock of the end user, UTC by default. Composed in 8 languages (en, tr, de, es,
+ * hi, pt, fr, ru); zh-Hans and zh-Hant read English. Daily horoscope API, zodiac forecast, sun
+ * sign horoscope, astrology prediction.
  *
  * GET /astrology/horoscope/{sign}/daily
  */
