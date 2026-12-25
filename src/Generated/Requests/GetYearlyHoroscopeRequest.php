@@ -22,9 +22,8 @@ use Saloon\Http\Request;
  * station placed in its house, and the dated events and planet positions behind the copy, so
  * the same sign and year always returns the same checkable text. Omit the year for the one in
  * progress, or pass any year from 1900 to 2100 to build an archive or plan ahead. Composed in
- * 8 languages (en, tr, de, es, hi, pt, fr, ru); zh-Hans and zh-Hant read English. Yearly
- * horoscope API, year ahead astrology, annual zodiac forecast, eclipse and retrograde
- * calendar.
+ * 8 languages (en, tr, de, es, hi, pt, fr, ru). Yearly horoscope API, year ahead astrology,
+ * annual zodiac forecast, eclipse and retrograde calendar.
  *
  * GET /astrology/horoscope/{sign}/yearly
  */

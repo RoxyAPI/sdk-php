@@ -21,9 +21,8 @@ use Saloon\Http\Request;
  * finance and advice, and every event at its exact instant, checkable against NASA JPL
  * Horizons, with no language model involved, so the same sign and month always returns the
  * same text. Pass any date inside a month to retrieve it, or timezone to roll the month over
- * on a local clock. Composed in 8 languages (en, tr, de, es, hi, pt, fr, ru); zh-Hans and
- * zh-Hant read English. Monthly horoscope API, zodiac monthly forecast, astrology monthly
- * prediction.
+ * on a local clock. Composed in 8 languages (en, tr, de, es, hi, pt, fr, ru). Monthly
+ * horoscope API, zodiac monthly forecast, astrology monthly prediction.
  *
  * GET /astrology/horoscope/{sign}/monthly
  */

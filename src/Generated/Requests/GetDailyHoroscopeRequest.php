@@ -21,8 +21,8 @@ use Saloon\Http\Request;
  * positions behind every claim, with no language model involved, so the same sign and date
  * always returns the same checkable text. Pass date to schedule ahead and timezone to read the
  * day on the clock of the end user, UTC by default. Composed in 8 languages (en, tr, de, es,
- * hi, pt, fr, ru); zh-Hans and zh-Hant read English. Daily horoscope API, zodiac forecast, sun
- * sign horoscope, astrology prediction.
+ * hi, pt, fr, ru). Daily horoscope API, zodiac forecast, sun sign horoscope, astrology
+ * prediction.
  *
  * GET /astrology/horoscope/{sign}/daily
  */
