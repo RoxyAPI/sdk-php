@@ -303,9 +303,10 @@ class KabbalahResource extends BaseResource
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
      *   language returns English.
      * @param string|null $timezone
-     *   IANA name or decimal offset, used only to decide which calendar date it is where the caller
-     *   is when date is omitted. It does not move the count, which is a calendar count rather than a
-     *   clock one.
+     *   Send the IANA timezone of the end user (from their device, or `cities[0].timezone` from
+     *   /location/search): it decides which local date is today. IANA name or decimal offset, used
+     *   only to decide which calendar date it is where the caller is when date is omitted. It does
+     *   not move the count, which is a calendar count rather than a clock one.
      *
      * @return array<string, mixed>
      */

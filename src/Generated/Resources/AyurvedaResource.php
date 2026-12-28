@@ -113,10 +113,11 @@ class AyurvedaResource extends BaseResource
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
      *   language returns English.
      * @param string|null $timezone
-     *   Selects which day counts as current when date is omitted, and which local day sunrise is
-     *   computed for. Defaults to UTC, so the reading rolls over at 00:00 UTC. Accepts an IANA name
-     *   (e.g. "Europe/London"), decimal hours (e.g. 5.5 for IST), or a fixed UTC offset (e.g.
-     *   "-05:00").
+     *   Send the IANA timezone of the end user (from their device, or `cities[0].timezone` from
+     *   /location/search): it decides which local date is today. Selects which day counts as current
+     *   when date is omitted, and which local day sunrise is computed for. Defaults to UTC, so the
+     *   reading rolls over at 00:00 UTC. Accepts an IANA name (e.g. "Europe/London"), decimal hours
+     *   (e.g. 5.5 for IST), or a fixed UTC offset (e.g. "-05:00").
      *
      * @return array<string, mixed>
      */

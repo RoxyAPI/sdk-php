@@ -592,11 +592,11 @@ class ChineseAstrologyResource extends BaseResource
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
      *   language returns English.
      * @param string|null $timezone
-     *   Selects which day counts as current when date is omitted. Defaults to UTC, so the reading
-     *   rolls over at 00:00 UTC each day. Pass the timezone of the end user to roll over on their
-     *   local clock instead. Ignored when date is set. Accepts an IANA name (e.g.
-     *   "America/New_York"), decimal hours (e.g. 5.5 for IST), or a fixed UTC offset (e.g.
-     *   "-05:00").
+     *   Send the IANA timezone of the end user (from their device, or `cities[0].timezone` from
+     *   /location/search): it decides which local date is today. Selects which day counts as current
+     *   when date is omitted. Defaults to UTC, so the reading rolls over at 00:00 UTC each day.
+     *   Ignored when date is set. Accepts an IANA name (e.g. "America/New_York"), decimal hours
+     *   (e.g. 5.5 for IST), or a fixed UTC offset (e.g. "-05:00").
      *
      * @return array<string, mixed>
      */

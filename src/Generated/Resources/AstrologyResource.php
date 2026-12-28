@@ -352,10 +352,11 @@ class AstrologyResource extends BaseResource
      * @param string|null $time
      *   Transit time in HH:MM:SS format (defaults to current time)
      * @param mixed|null $timezone
-     *   Transit timezone: decimal hours from UTC OR IANA name (e.g. "America/New_York"). IANA
-     *   resolved to the DST-correct offset for the transit date. When `date` or `time` is omitted,
-     *   the current moment is read in this zone, so `transitDate` and `transitTime` come back as its
-     *   local clock. Defaults to 0 (UTC).
+     *   Send the IANA timezone of the end user (from their device, or `cities[0].timezone` from
+     *   /location/search): it decides which local date is today. Transit timezone: decimal hours
+     *   from UTC OR IANA name (e.g. "America/New_York"). IANA resolved to the DST-correct offset for
+     *   the transit date. When `date` or `time` is omitted, the current moment is read in this zone,
+     *   so `transitDate` and `transitTime` come back as its local clock. Defaults to 0 (UTC).
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -1311,9 +1312,11 @@ class AstrologyResource extends BaseResource
      *   Time in 24-hour HH:MM:SS format. Defaults to 12:00:00 (noon). Moon moves ~13 degrees per day
      *   so time affects phase precision.
      * @param string|null $timezone
-     *   IANA name (e.g. "America/New_York", "Europe/London"), decimal hours (e.g. -5 for EST, 1 for
-     *   CET), or a fixed UTC offset (e.g. "-05:00"). IANA resolved to the DST-correct offset for the
-     *   given date. With `date` omitted, today is the date in this zone. Defaults to 0 (UTC).
+     *   Send the IANA timezone of the end user (from their device, or `cities[0].timezone` from
+     *   /location/search): it decides which local date is today. IANA name (e.g. "America/New_York",
+     *   "Europe/London"), decimal hours (e.g. -5 for EST, 1 for CET), or a fixed UTC offset (e.g.
+     *   "-05:00"). IANA resolved to the DST-correct offset for the given date. With `date` omitted,
+     *   today is the date in this zone. Defaults to 0 (UTC).
      *
      * @return array<string, mixed>
      */
@@ -1353,11 +1356,12 @@ class AstrologyResource extends BaseResource
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
      *   language returns English.
      * @param string|null $timezone
-     *   The clock the day is read on: it decides which events fall on the date, so a transit the
-     *   evening before in the timezone of the end user is never called today, and which date is
-     *   current when date is omitted. Defaults to UTC. Accepts an IANA name (e.g.
-     *   "America/New_York"), decimal hours (e.g. 5.5 for IST), or a fixed UTC offset (e.g.
-     *   "-05:00").
+     *   Send the IANA timezone of the end user (from their device, or `cities[0].timezone` from
+     *   /location/search): it decides which local date is today. The clock the day is read on: it
+     *   decides which events fall on the date, so a transit the evening before in the timezone of
+     *   the end user is never called today, and which date is current when date is omitted. Defaults
+     *   to UTC. Accepts an IANA name (e.g. "America/New_York"), decimal hours (e.g. 5.5 for IST), or
+     *   a fixed UTC offset (e.g. "-05:00").
      *
      * @return array<string, mixed>
      */
@@ -1459,10 +1463,12 @@ class AstrologyResource extends BaseResource
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
      *   language returns English.
      * @param string|null $timezone
-     *   The clock the month is read on: it decides which events fall inside the calendar month, the
-     *   date each is dated by, and which month is current when date is omitted. Defaults to UTC.
-     *   Accepts an IANA name (e.g. "America/New_York"), decimal hours (e.g. 5.5 for IST), or a fixed
-     *   UTC offset (e.g. "-05:00").
+     *   Send the IANA timezone of the end user (from their device, or `cities[0].timezone` from
+     *   /location/search): it decides which local date is today. The clock the month is read on: it
+     *   decides which events fall inside the calendar month, the date each is dated by, and which
+     *   month is current when date is omitted. Defaults to UTC. Accepts an IANA name (e.g.
+     *   "America/New_York"), decimal hours (e.g. 5.5 for IST), or a fixed UTC offset (e.g.
+     *   "-05:00").
      *
      * @return array<string, mixed>
      */
@@ -1849,10 +1855,12 @@ class AstrologyResource extends BaseResource
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
      *   language returns English.
      * @param string|null $timezone
-     *   The clock the week is read on: it decides which events fall inside the Monday to Sunday
-     *   week, the day each is dated by, and which week is current when date is omitted. Defaults to
-     *   UTC. Accepts an IANA name (e.g. "America/New_York"), decimal hours (e.g. 5.5 for IST), or a
-     *   fixed UTC offset (e.g. "-05:00").
+     *   Send the IANA timezone of the end user (from their device, or `cities[0].timezone` from
+     *   /location/search): it decides which local date is today. The clock the week is read on: it
+     *   decides which events fall inside the Monday to Sunday week, the day each is dated by, and
+     *   which week is current when date is omitted. Defaults to UTC. Accepts an IANA name (e.g.
+     *   "America/New_York"), decimal hours (e.g. 5.5 for IST), or a fixed UTC offset (e.g.
+     *   "-05:00").
      *
      * @return array<string, mixed>
      */
@@ -1890,11 +1898,11 @@ class AstrologyResource extends BaseResource
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
      *   language returns English.
      * @param string|null $timezone
-     *   Selects which year counts as current when year is omitted. Defaults to UTC, so the forecast
-     *   rolls over at 00:00 UTC on January 1. Pass the timezone of the end user to roll over on
-     *   their local clock instead. Ignored when year is set. Accepts an IANA name (e.g.
-     *   "America/New_York"), decimal hours (e.g. 5.5 for IST), or a fixed UTC offset (e.g.
-     *   "-05:00").
+     *   Send the IANA timezone of the end user (from their device, or `cities[0].timezone` from
+     *   /location/search): it decides which local date is today. Selects which year counts as
+     *   current when year is omitted. Defaults to UTC, so the forecast rolls over at 00:00 UTC on
+     *   January 1. Ignored when year is set. Accepts an IANA name (e.g. "America/New_York"), decimal
+     *   hours (e.g. 5.5 for IST), or a fixed UTC offset (e.g. "-05:00").
      * @param int|null $year
      *   Calendar year to forecast, 1900 to 2100. Defaults to the current year in the timezone
      *   parameter.
