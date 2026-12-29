@@ -33,7 +33,7 @@ class ReportsResource extends BaseResource
      *   at Beginning of Spring rather than on 1 January, and the month pillar turns at each of the
      *   twelve minor solar terms rather than at a calendar month boundary.
      * @param string $gender
-     *   Subject sex, used only to pick the luck-pillar direction: a male born in a yang-stem year
+     *   Subject sex, used only to pick the luck-pillar direction. A male born in a yang-stem year
      *   and a female born in a yin-stem year run forward through the sexagenary cycle, and the other
      *   two combinations run backward. It affects nothing else in the response.
      * @param string $time
@@ -464,10 +464,10 @@ class ReportsResource extends BaseResource
      * @param string $fullName
      *   Full birth name as it appears on the birth certificate. Used for every letter-based number
      *   in the chart: Expression, Soul Urge, Personality, Karmic Lessons, Hidden Passion,
-     *   Subconscious Self and the special letters. A name in any script is converted to Latin
-     *   letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded
-     *   to the base letter, and the calculation lists the letters counted. For a script that does
-     *   not write its vowels, send the Latin spelling the person uses.
+     *   Subconscious Self and the special letters. Any script is read; for one that does not write
+     *   its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the
+     *   passport spelling, accents fold to the base letter, and the calculation lists the letters
+     *   counted.
      * @param int $month
      *   Birth month (1-12)
      * @param int $year

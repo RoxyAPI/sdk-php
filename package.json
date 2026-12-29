@@ -1,7 +1,7 @@
 {
   "name": "roxyapi-sdk-php-tooling",
   "private": true,
-  "version": "1.2.27",
+  "version": "1.2.28",
   "description": "Codegen tooling for the roxyapi/sdk Composer package. Not published.",
   "type": "module",
   "scripts": {

@@ -34,10 +34,9 @@ class IchingResource extends BaseResource
      *   Date for the reading in YYYY-MM-DD format. Defaults to today (UTC). Useful for viewing past
      *   daily readings or pre-generating future ones.
      * @param string|null $seed
-     *   Optional seed for reproducible readings. Same seed + same date = same hexagram every time.
-     *   Pass any unique identifier (userId, email hash, session token) to give each user their own
-     *   hexagram for the day. Without a seed every caller receives the same shared hexagram of the
-     *   day.
+     *   Pass a per-user id (userId, email hash, session token) so each user gets their own hexagram
+     *   of the day; without one every caller shares the same hexagram. Same seed + same date = same
+     *   hexagram every time.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -104,10 +103,9 @@ class IchingResource extends BaseResource
      *   Date for the reading in YYYY-MM-DD format. Defaults to today (UTC). Useful for viewing past
      *   daily readings or pre-generating future ones.
      * @param string|null $seed
-     *   Optional seed for reproducible readings. Same seed + same date = same hexagram every time.
-     *   Pass any unique identifier (userId, email hash, session token) to give each user their own
-     *   hexagram for the day. Without a seed every caller receives the same shared hexagram of the
-     *   day.
+     *   Pass a per-user id (userId, email hash, session token) so each user gets their own hexagram
+     *   of the day; without one every caller shares the same hexagram. Same seed + same date = same
+     *   hexagram every time.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested

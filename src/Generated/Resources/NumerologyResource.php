@@ -31,10 +31,10 @@ class NumerologyResource extends BaseResource
      * POST /numerology/karmic-lessons
      *
      * @param string $fullName
-     *   Full birth name to analyze for missing numbers. A name in any script is converted to Latin
-     *   letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded
-     *   to the base letter, and the calculation lists the letters counted. For a script that does
-     *   not write its vowels, send the Latin spelling the person uses.
+     *   Full birth name to analyze for missing numbers. Any script is read; for one that does not
+     *   write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted
+     *   as the passport spelling, accents fold to the base letter, and the calculation lists the
+     *   letters counted.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -99,11 +99,10 @@ class NumerologyResource extends BaseResource
      *   Birth day (1 to 31)
      * @param string $fullName
      *   Full birth name as it appears on the birth certificate, first, middle and last names
-     *   separated by spaces. Used to calculate the Expression, Soul Urge and Personality numbers. A
-     *   name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as
-     *   the passport spelling and accents folded to the base letter, and the calculation lists the
-     *   letters counted. For a script that does not write its vowels, send the Latin spelling the
-     *   person uses.
+     *   separated by spaces. Used to calculate the Expression, Soul Urge and Personality numbers.
+     *   Any script is read; for one that does not write its vowels, send the Latin spelling the
+     *   person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the
+     *   base letter, and the calculation lists the letters counted.
      * @param int $month
      *   Birth month (1 to 12)
      * @param int $year
@@ -143,10 +142,10 @@ class NumerologyResource extends BaseResource
      * POST /numerology/business-name
      *
      * @param string $name
-     *   The business or brand name to evaluate. A name in any script is converted to Latin letters
-     *   before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the
-     *   base letter, and the calculation lists the letters counted. For a script that does not write
-     *   its vowels, send the Latin spelling the person uses.
+     *   The business or brand name to evaluate. Any script is read; for one that does not write its
+     *   vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the
+     *   passport spelling, accents fold to the base letter, and the calculation lists the letters
+     *   counted.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -181,10 +180,10 @@ class NumerologyResource extends BaseResource
      *   The name to analyze. Chaldean tradition uses the name a person is most known by, not
      *   necessarily the full legal birth name. It needs at least one vowel (A, E, I, O, U) and one
      *   consonant, since the Soul Urge is read from the vowels and the Personality from the
-     *   consonants; Y counts as a consonant. A name in any script is converted to Latin letters
-     *   before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the
-     *   base letter, and the calculation lists the letters counted. For a script that does not write
-     *   its vowels, send the Latin spelling the person uses.
+     *   consonants; Y counts as a consonant. Any script is read; for one that does not write its
+     *   vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the
+     *   passport spelling, accents fold to the base letter, and the calculation lists the letters
+     *   counted.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -216,10 +215,10 @@ class NumerologyResource extends BaseResource
      * POST /numerology/dual
      *
      * @param string $name
-     *   The name to analyze in both systems. A name in any script is converted to Latin letters
-     *   before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the
-     *   base letter, and the calculation lists the letters counted. For a script that does not write
-     *   its vowels, send the Latin spelling the person uses.
+     *   The name to analyze in both systems. Any script is read; for one that does not write its
+     *   vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the
+     *   passport spelling, accents fold to the base letter, and the calculation lists the letters
+     *   counted.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -250,10 +249,10 @@ class NumerologyResource extends BaseResource
      * POST /numerology/expression
      *
      * @param string $fullName
-     *   Full birth name (first, middle, last). A name in any script is converted to Latin letters
-     *   before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the
-     *   base letter, and the calculation lists the letters counted. For a script that does not write
-     *   its vowels, send the Latin spelling the person uses.
+     *   Full birth name (first, middle, last). Any script is read; for one that does not write its
+     *   vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the
+     *   passport spelling, accents fold to the base letter, and the calculation lists the letters
+     *   counted.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -329,10 +328,9 @@ class NumerologyResource extends BaseResource
      *   Your Expression number (1-9, 11, 22, 33). Optional if fullName is provided.
      * @param string|null $fullName
      *   Full birth name to calculate the Expression number automatically. Use instead of passing
-     *   expression directly. A name in any script is converted to Latin letters before it is
-     *   counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter,
-     *   and the calculation lists the letters counted. For a script that does not write its vowels,
-     *   send the Latin spelling the person uses.
+     *   expression directly. Any script is read; for one that does not write its vowels, send the
+     *   Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling,
+     *   accents fold to the base letter, and the calculation lists the letters counted.
      * @param int|null $lifePath
      *   Your Life Path number (1-9, 11, 22, 33). Optional if year, month, day are provided.
      * @param int|null $month
@@ -445,10 +443,9 @@ class NumerologyResource extends BaseResource
      *
      * @param string $fullName
      *   Full birth name. Its consonants give the Personality number, so a name with none is refused.
-     *   A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek
-     *   as the passport spelling and accents folded to the base letter, and the calculation lists
-     *   the letters counted. For a script that does not write its vowels, send the Latin spelling
-     *   the person uses.
+     *   Any script is read; for one that does not write its vowels, send the Latin spelling the
+     *   person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the
+     *   base letter, and the calculation lists the letters counted.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -558,10 +555,9 @@ class NumerologyResource extends BaseResource
      *
      * @param string $fullName
      *   Full birth name. Its vowels A, E, I, O and U give the Soul Urge, so a name with none is
-     *   refused. A name in any script is converted to Latin letters before it is counted, Cyrillic
-     *   and Greek as the passport spelling and accents folded to the base letter, and the
-     *   calculation lists the letters counted. For a script that does not write its vowels, send the
-     *   Latin spelling the person uses.
+     *   refused. Any script is read; for one that does not write its vowels, send the Latin spelling
+     *   the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to
+     *   the base letter, and the calculation lists the letters counted.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -593,10 +589,10 @@ class NumerologyResource extends BaseResource
      * @param int|null $day
      *   Birth day (checks Birth Day on its own, and Life Path with year and month)
      * @param string|null $fullName
-     *   Full birth name (checks Expression, Soul Urge, Personality). A name in any script is
-     *   converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling
-     *   and accents folded to the base letter, and the calculation lists the letters counted. For a
-     *   script that does not write its vowels, send the Latin spelling the person uses.
+     *   Full birth name (checks Expression, Soul Urge, Personality). Any script is read; for one
+     *   that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek
+     *   are converted as the passport spelling, accents fold to the base letter, and the calculation
+     *   lists the letters counted.
      * @param int|null $month
      *   Birth month (checks Life Path)
      * @param int|null $year
@@ -643,10 +639,10 @@ class NumerologyResource extends BaseResource
      * @param string $fullName
      *   Full birth name as it appears on the birth certificate. Used for every letter-based number
      *   in the chart: Expression, Soul Urge, Personality, Karmic Lessons, Hidden Passion,
-     *   Subconscious Self and the special letters. A name in any script is converted to Latin
-     *   letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded
-     *   to the base letter, and the calculation lists the letters counted. For a script that does
-     *   not write its vowels, send the Latin spelling the person uses.
+     *   Subconscious Self and the special letters. Any script is read; for one that does not write
+     *   its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the
+     *   passport spelling, accents fold to the base letter, and the calculation lists the letters
+     *   counted.
      * @param int $month
      *   Birth month (1-12)
      * @param int $year
@@ -731,9 +727,9 @@ class NumerologyResource extends BaseResource
      *   Date for the reading in YYYY-MM-DD format. Defaults to today (UTC). Useful for viewing past
      *   daily readings or pre-generating future ones.
      * @param string|null $seed
-     *   Optional seed for reproducible readings. Same seed + same date = same number every time.
-     *   Pass any unique identifier (userId, email hash, session token) to give each user their own
-     *   number for the day. Without a seed every caller receives the same shared number of the day.
+     *   Pass a per-user id (userId, email hash, session token) so each user gets their own number of
+     *   the day; without one every caller shares the same number. Same seed + same date = same
+     *   number every time.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested

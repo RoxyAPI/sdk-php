@@ -115,13 +115,14 @@ class VastuResource extends BaseResource
      *   of the plot, so a coordinate read off a drawing that lands slightly inside or outside still
      *   resolves. Send this or doorPosition, never both.
      * @param float|null $doorPosition
-     *   Where the main door sits along the facing side, as a fraction from 0 to 1 measured from the
-     *   corner the chapter starts that side at: the north-east for an east facing, the south-east
-     *   for a south facing, the south-west for a west facing and the north-west for a north facing.
-     *   The side carries 8 padas, so to aim at pada n of 8 send its midpoint, (n - 0.5) / 8: 0.0625
-     *   for the first pada, 0.4375 for the fourth, 0.9375 for the eighth. The response names the
-     *   pada the fraction resolved to in ordinalOnSide. Requires a cardinal facing, since an
-     *   intercardinal facing names no single side. Send this or door, never both.
+     *   Where the main door sits along the facing side, as a fraction from 0 to 1 running clockwise
+     *   round the plot, so from the north-east corner on an east facing. The side starts at the
+     *   south-east for a south facing, the south-west for a west facing and the north-west for a
+     *   north facing, the corners the chapter starts each side at. The side carries 8 padas, so to
+     *   aim at pada n of 8 send its midpoint, (n - 0.5) / 8: 0.0625 for the first pada, 0.4375 for
+     *   the fourth, 0.9375 for the eighth. The response names the pada the fraction resolved to in
+     *   ordinalOnSide. Requires a cardinal facing, since an intercardinal facing names no single
+     *   side. Send this or door, never both.
      * @param string|null $facing
      *   Direction the front of the house looks out toward, one of the eight compass sectors. Case
      *   and punctuation are folded, so north-east, northeast and NorthEast all resolve. Send this or
@@ -132,7 +133,7 @@ class VastuResource extends BaseResource
      *   facing endpoints use, so a bearing works unchanged across the two domains. Send this or
      *   facing, never both.
      * @param string|null $grid
-     *   Which division of the ground to read: 81-pada is the Paramasayika of Brihat Samhita 53.42,
+     *   Which division of the ground to read. 81-pada is the Paramasayika of Brihat Samhita 53.42,
      *   the grid the chapter numbers and names every devata on, and 64-pada is the Manduka of 53.55,
      *   for which the chapter gives structure only and no devata names. Defaults to 81-pada.
      * @param string|null $lang
@@ -365,7 +366,7 @@ class VastuResource extends BaseResource
      *   rectangle, or polygon for anything else. The x axis runs east and the y axis north, and the
      *   mandala is aligned to the compass rather than to the building.
      * @param string|null $grid
-     *   Which division of the ground to read: 81-pada is the Paramasayika of Brihat Samhita 53.42,
+     *   Which division of the ground to read. 81-pada is the Paramasayika of Brihat Samhita 53.42,
      *   the grid the chapter numbers and names every devata on, and 64-pada is the Manduka of 53.55,
      *   for which the chapter gives structure only and no devata names. Defaults to 81-pada.
      * @param string|null $lang

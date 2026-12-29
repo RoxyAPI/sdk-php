@@ -233,10 +233,9 @@ class CrystalsResource extends BaseResource
      *   Date for the reading in YYYY-MM-DD format. Defaults to today (UTC). Useful for viewing past
      *   daily readings or pre-generating future ones.
      * @param string|null $seed
-     *   Optional seed for reproducible readings. Same seed + same date = same crystal every time.
-     *   Pass any unique identifier (userId, email hash, session token) to give each user their own
-     *   crystal for the day. Without a seed every caller receives the same shared crystal of the
-     *   day.
+     *   Pass a per-user id (userId, email hash, session token) so each user gets their own crystal
+     *   of the day; without one every caller shares the same crystal. Same seed + same date = same
+     *   crystal every time.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -400,9 +399,9 @@ class CrystalsResource extends BaseResource
      * GET /crystals/search
      *
      * @param string $q
-     *   Search query (2-50 characters). Matches words and word beginnings in crystal names,
-     *   keywords, descriptions, and meaning fields, case and accent insensitive, with typos
-     *   forgiven. Name matches rank first.
+     *   Search query (2-50 characters). Matches words and word beginnings, in English or in the
+     *   request `lang`, in crystal names, keywords, descriptions, and meaning fields, case and
+     *   accent insensitive, with typos forgiven. Name matches rank first.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested

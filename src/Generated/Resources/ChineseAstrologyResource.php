@@ -260,7 +260,7 @@ class ChineseAstrologyResource extends BaseResource
      *   at Beginning of Spring rather than on 1 January, and the month pillar turns at each of the
      *   twelve minor solar terms rather than at a calendar month boundary.
      * @param string $gender
-     *   Subject sex, used only to pick the luck-pillar direction: a male born in a yang-stem year
+     *   Subject sex, used only to pick the luck-pillar direction. A male born in a yang-stem year
      *   and a female born in a yin-stem year run forward through the sexagenary cycle, and the other
      *   two combinations run backward. It affects nothing else in the response.
      * @param string $time

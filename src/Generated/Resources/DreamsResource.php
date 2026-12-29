@@ -35,9 +35,9 @@ class DreamsResource extends BaseResource
      *   Date for the reading in YYYY-MM-DD format. Defaults to today (UTC). Useful for viewing past
      *   daily readings or pre-generating future ones.
      * @param string|null $seed
-     *   Optional seed for reproducible readings. Same seed + same date = same symbol every time.
-     *   Pass any unique identifier (userId, email hash, session token) to give each user their own
-     *   symbol for the day. Without a seed every caller receives the same shared symbol of the day.
+     *   Pass a per-user id (userId, email hash, session token) so each user gets their own symbol of
+     *   the day; without one every caller shares the same symbol. Same seed + same date = same
+     *   symbol every time.
      *
      * @return array<string, mixed>
      */

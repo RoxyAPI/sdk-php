@@ -267,10 +267,9 @@ class TarotResource extends BaseResource
      *   Bad: "What should I do about my life?" The more specific the question, the more useful the
      *   tarot guidance.
      * @param string|null $seed
-     *   Optional seed for reproducible results. The same seed always draws the same card, whatever
-     *   the question, so build it from your user and the question (for example `user-42:` plus a
-     *   hash of the question) to give each question one answer. Useful for testing, sharing
-     *   readings, or ensuring consistency. Omit for random draws each time.
+     *   Optional seed. One seed draws the same card whatever the question, so build it from the user
+     *   and the question (`user-42:` plus a hash of the question) to give each question one answer.
+     *   Omit for a random draw.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
@@ -406,9 +405,9 @@ class TarotResource extends BaseResource
      *   Date for the reading in YYYY-MM-DD format. Defaults to today (UTC). Useful for viewing past
      *   daily readings or pre-generating future ones.
      * @param string|null $seed
-     *   Optional seed for reproducible readings. Same seed + same date = same card every time. Pass
-     *   any unique identifier (userId, email hash, session token) to give each user their own card
-     *   for the day. Without a seed every caller receives the same shared card of the day.
+     *   Pass a per-user id (userId, email hash, session token) so each user gets their own card of
+     *   the day; without one every caller shares the same card. Same seed + same date = same card
+     *   every time.
      * @param string|null $lang
      *   Response language (BCP 47). Supported: en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant.
      *   Defaults to en. Coverage varies by domain, and a field with no translation in the requested
