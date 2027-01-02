@@ -20,9 +20,9 @@ use Saloon\Http\Request;
  * overview, love, career, health, finance and advice, and the dated events and planet
  * positions behind every claim, with no language model involved, so the same sign and date
  * always returns the same checkable text. Pass date to schedule ahead and timezone to read the
- * day on the clock of the end user, UTC by default. Composed in 8 languages (en, tr, de, es,
- * hi, pt, fr, ru). Daily horoscope API, zodiac forecast, sun sign horoscope, astrology
- * prediction.
+ * day on the clock of the end user, UTC by default. Composed in 10 languages (en, tr, de, es,
+ * hi, pt, fr, ru, zh-Hans, zh-Hant). Daily horoscope API, zodiac forecast, sun sign horoscope,
+ * astrology prediction.
  *
  * GET /astrology/horoscope/{sign}/daily
  */

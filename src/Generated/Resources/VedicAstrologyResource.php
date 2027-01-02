@@ -1178,8 +1178,9 @@ class VedicAstrologyResource extends BaseResource
      * grouped by rashi with nakshatra and pada. Every chart carries a Vedic chart reading written
      * for that birth: the kundli at a glance, every graha read in its rashi and its nakshatra, and
      * every bhava read from its lord and the grahas it holds, in English, German, Spanish, French,
-     * Hindi, Portuguese, Russian, Turkish. Rahu and Ketu are the mean lunar node, referred to the
-     * true equinox of date, with Ketu exactly opposite Rahu.
+     * Hindi, Portuguese, Russian, Turkish, Chinese (Simplified), Chinese (Traditional). Rahu and
+     * Ketu are the mean lunar node, referred to the true equinox of date, with Ketu exactly
+     * opposite Rahu.
      *
      * POST /vedic-astrology/birth-chart
      *
@@ -3608,7 +3609,7 @@ class VedicAstrologyResource extends BaseResource
      *
      * Get the complete list of 12 rashis (zodiac signs) in Vedic astrology. Returns Sanskrit
      * names, Western equivalents, sidereal date ranges, symbols, governing Adityas, and
-     * traditional significations for each rashi. Reference data for Mesha through Meen. Essential
+     * traditional significations for each rashi. Reference data for Mesha through Meena. Essential
      * for zodiac sign lookup tables, astrology apps, and rashi-based UI components.
      *
      * GET /vedic-astrology/rashis

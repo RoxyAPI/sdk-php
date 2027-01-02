@@ -24,8 +24,8 @@ use Saloon\Traits\Body\HasJsonBody;
  * and minor aspects, Ascendant, Midheaven, and the dominant elements and modalities. Every
  * chart carries an editorial reading written for that birth: an opening synthesis, love,
  * career and home chapters, a closing, and a reading for each planet, aspect, the Ascendant
- * and the Midheaven, in English, German, Spanish, French, Hindi, Portuguese, Russian, Turkish.
- * Verified against NASA JPL Horizons.
+ * and the Midheaven, in English, German, Spanish, French, Hindi, Portuguese, Russian, Turkish,
+ * Chinese (Simplified), Chinese (Traditional). Verified against NASA JPL Horizons.
  *
  * POST /astrology/natal-chart
  */

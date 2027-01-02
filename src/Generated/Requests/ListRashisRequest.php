@@ -17,7 +17,7 @@ use Saloon\Http\Request;
  *
  * Get the complete list of 12 rashis (zodiac signs) in Vedic astrology. Returns Sanskrit
  * names, Western equivalents, sidereal date ranges, symbols, governing Adityas, and
- * traditional significations for each rashi. Reference data for Mesha through Meen. Essential
+ * traditional significations for each rashi. Reference data for Mesha through Meena. Essential
  * for zodiac sign lookup tables, astrology apps, and rashi-based UI components.
  *
  * GET /vedic-astrology/rashis

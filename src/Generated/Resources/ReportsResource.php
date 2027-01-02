@@ -105,7 +105,7 @@ class ReportsResource extends BaseResource
      *   Horse year under li-chun.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
-     *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
+     *   en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant. Defaults to en.
      *
      * @return array<string, mixed>
      */
@@ -195,7 +195,7 @@ class ReportsResource extends BaseResource
      *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
-     *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
+     *   en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant. Defaults to en.
      *
      * @return array<string, mixed>
      */
@@ -278,7 +278,7 @@ class ReportsResource extends BaseResource
      *   name is resolved to the offset in force at the given date and time. Defaults to 5.5.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
-     *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
+     *   en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant. Defaults to en.
      *
      * @return array<string, mixed>
      */
@@ -349,7 +349,7 @@ class ReportsResource extends BaseResource
      *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
-     *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
+     *   en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant. Defaults to en.
      *
      * @return array<string, mixed>
      */
@@ -425,7 +425,7 @@ class ReportsResource extends BaseResource
      *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
-     *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
+     *   en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant. Defaults to en.
      *
      * @return array<string, mixed>
      */
@@ -499,7 +499,7 @@ class ReportsResource extends BaseResource
      *   currentYear is absent. Defaults to today (UTC).
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
-     *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
+     *   en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant. Defaults to en.
      *
      * @return array<string, mixed>
      */
@@ -553,7 +553,7 @@ class ReportsResource extends BaseResource
      *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
-     *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
+     *   en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant. Defaults to en.
      *
      * @return array<string, mixed>
      */
@@ -608,7 +608,7 @@ class ReportsResource extends BaseResource
      *   same spreads the spread routes cast.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
-     *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
+     *   en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant. Defaults to en.
      *
      * @return array<string, mixed>
      */
@@ -686,7 +686,7 @@ class ReportsResource extends BaseResource
      *   billed. An expired token, or one for a different request, bills as usual.
      * @param string|null $lang
      *   Report language (BCP 47): the labels, headings and readings are written in it. Supported:
-     *   en, tr, de, es, hi, pt, fr, ru. Defaults to en.
+     *   en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant. Defaults to en.
      *
      * @return array<string, mixed>
      */

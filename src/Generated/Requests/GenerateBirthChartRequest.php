@@ -21,8 +21,9 @@ use Saloon\Traits\Body\HasJsonBody;
  * grouped by rashi with nakshatra and pada. Every chart carries a Vedic chart reading written
  * for that birth: the kundli at a glance, every graha read in its rashi and its nakshatra, and
  * every bhava read from its lord and the grahas it holds, in English, German, Spanish, French,
- * Hindi, Portuguese, Russian, Turkish. Rahu and Ketu are the mean lunar node, referred to the
- * true equinox of date, with Ketu exactly opposite Rahu.
+ * Hindi, Portuguese, Russian, Turkish, Chinese (Simplified), Chinese (Traditional). Rahu and
+ * Ketu are the mean lunar node, referred to the true equinox of date, with Ketu exactly
+ * opposite Rahu.
  *
  * POST /vedic-astrology/birth-chart
  */

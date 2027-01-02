@@ -20,8 +20,9 @@ use Saloon\Http\Request;
  * overview, love, career, health, finance and advice, lucky days, compatible signs and every
  * event dated beside the prose, with no language model involved, so the same sign and week
  * always returns the same checkable text. Pass any date inside a week to retrieve it, or
- * timezone to roll the week over on a local clock. Composed in 8 languages (en, tr, de, es,
- * hi, pt, fr, ru). Weekly horoscope API, zodiac weekly forecast, astrology weekly prediction.
+ * timezone to roll the week over on a local clock. Composed in 10 languages (en, tr, de, es,
+ * hi, pt, fr, ru, zh-Hans, zh-Hant). Weekly horoscope API, zodiac weekly forecast, astrology
+ * weekly prediction.
  *
  * GET /astrology/horoscope/{sign}/weekly
  */

@@ -853,8 +853,8 @@ class AstrologyResource extends BaseResource
      * and minor aspects, Ascendant, Midheaven, and the dominant elements and modalities. Every
      * chart carries an editorial reading written for that birth: an opening synthesis, love,
      * career and home chapters, a closing, and a reading for each planet, aspect, the Ascendant
-     * and the Midheaven, in English, German, Spanish, French, Hindi, Portuguese, Russian, Turkish.
-     * Verified against NASA JPL Horizons.
+     * and the Midheaven, in English, German, Spanish, French, Hindi, Portuguese, Russian, Turkish,
+     * Chinese (Simplified), Chinese (Traditional). Verified against NASA JPL Horizons.
      *
      * POST /astrology/natal-chart
      *
@@ -1340,9 +1340,9 @@ class AstrologyResource extends BaseResource
      * overview, love, career, health, finance and advice, and the dated events and planet
      * positions behind every claim, with no language model involved, so the same sign and date
      * always returns the same checkable text. Pass date to schedule ahead and timezone to read the
-     * day on the clock of the end user, UTC by default. Composed in 8 languages (en, tr, de, es,
-     * hi, pt, fr, ru). Daily horoscope API, zodiac forecast, sun sign horoscope, astrology
-     * prediction.
+     * day on the clock of the end user, UTC by default. Composed in 10 languages (en, tr, de, es,
+     * hi, pt, fr, ru, zh-Hans, zh-Hant). Daily horoscope API, zodiac forecast, sun sign horoscope,
+     * astrology prediction.
      *
      * GET /astrology/horoscope/{sign}/daily
      *
@@ -1448,8 +1448,8 @@ class AstrologyResource extends BaseResource
      * finance and advice, and every event at its exact instant, checkable against NASA JPL
      * Horizons, with no language model involved, so the same sign and month always returns the
      * same text. Pass any date inside a month to retrieve it, or timezone to roll the month over
-     * on a local clock. Composed in 8 languages (en, tr, de, es, hi, pt, fr, ru). Monthly
-     * horoscope API, zodiac monthly forecast, astrology monthly prediction.
+     * on a local clock. Composed in 10 languages (en, tr, de, es, hi, pt, fr, ru, zh-Hans,
+     * zh-Hant). Monthly horoscope API, zodiac monthly forecast, astrology monthly prediction.
      *
      * GET /astrology/horoscope/{sign}/monthly
      *
@@ -1840,8 +1840,9 @@ class AstrologyResource extends BaseResource
      * overview, love, career, health, finance and advice, lucky days, compatible signs and every
      * event dated beside the prose, with no language model involved, so the same sign and week
      * always returns the same checkable text. Pass any date inside a week to retrieve it, or
-     * timezone to roll the week over on a local clock. Composed in 8 languages (en, tr, de, es,
-     * hi, pt, fr, ru). Weekly horoscope API, zodiac weekly forecast, astrology weekly prediction.
+     * timezone to roll the week over on a local clock. Composed in 10 languages (en, tr, de, es,
+     * hi, pt, fr, ru, zh-Hans, zh-Hant). Weekly horoscope API, zodiac weekly forecast, astrology
+     * weekly prediction.
      *
      * GET /astrology/horoscope/{sign}/weekly
      *
@@ -1886,8 +1887,8 @@ class AstrologyResource extends BaseResource
      * station placed in its house, and the dated events and planet positions behind the copy, so
      * the same sign and year always returns the same checkable text. Omit the year for the one in
      * progress, or pass any year from 1900 to 2100 to build an archive or plan ahead. Composed in
-     * 8 languages (en, tr, de, es, hi, pt, fr, ru). Yearly horoscope API, year ahead astrology,
-     * annual zodiac forecast, eclipse and retrograde calendar.
+     * 10 languages (en, tr, de, es, hi, pt, fr, ru, zh-Hans, zh-Hant). Yearly horoscope API, year
+     * ahead astrology, annual zodiac forecast, eclipse and retrograde calendar.
      *
      * GET /astrology/horoscope/{sign}/yearly
      *
